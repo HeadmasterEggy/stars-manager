@@ -767,6 +767,10 @@
     "category": "AI Agent",
     "source": "rule"
   },
+  "meta/astryx": {
+    "category": "AI Agent",
+    "source": "rule"
+  },
   "microsoft/markitdown": {
     "category": "LLM & 大模型",
     "source": "rule"
