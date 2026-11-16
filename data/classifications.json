@@ -187,10 +187,6 @@
     "category": "其他",
     "source": "rule"
   },
-  "JimLiu/baoyu-design": {
-    "category": "AI Agent",
-    "source": "rule"
-  },
   "JohanyCheung/fsauor": {
     "category": "其他",
     "source": "rule"
@@ -511,6 +507,10 @@
     "category": "学习资源",
     "source": "rule"
   },
+  "e2e-inc/e2e": {
+    "category": "AI Agent",
+    "source": "rule"
+  },
   "earendil-works/pi": {
     "category": "AI Agent",
     "source": "rule"
@@ -673,10 +673,6 @@
   },
   "karpathy/makemore": {
     "category": "LLM & 大模型",
-    "source": "rule"
-  },
-  "kepano/obsidian-skills": {
-    "category": "AI Agent",
     "source": "rule"
   },
   "koala73/worldmonitor": {
@@ -851,6 +847,10 @@
     "category": "其他",
     "source": "rule"
   },
+  "obsidianmd/obsidian-skills": {
+    "category": "AI Agent",
+    "source": "rule"
+  },
   "oldwinter/knowledge-garden": {
     "category": "学习资源",
     "source": "rule"
@@ -981,10 +981,6 @@
   },
   "tensorflow/tensor2tensor": {
     "category": "LLM & 大模型",
-    "source": "rule"
-  },
-  "tester-army/e2e": {
-    "category": "Full Stack 开发",
     "source": "rule"
   },
   "thedotmack/claude-mem": {
