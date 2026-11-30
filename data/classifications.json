@@ -355,6 +355,10 @@
     "category": "AI Agent",
     "source": "rule"
   },
+  "amosblomqvist/learnharness": {
+    "category": "AI Agent",
+    "source": "rule"
+  },
   "amosblomqvist/pi-config": {
     "category": "其他",
     "source": "rule"
