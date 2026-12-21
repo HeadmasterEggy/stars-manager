@@ -1,8 +1,24 @@
 {
   "user": "HeadmasterEggy",
-  "fetched_at": "2026-12-14T17:27:05+00:00",
-  "count": 274,
+  "fetched_at": "2026-12-21T08:56:18+00:00",
+  "count": 275,
   "repos": [
+    {
+      "full_name": "Peoley199/HGhubX",
+      "name": "HGhubX",
+      "owner": "Peoley199",
+      "url": "https://github.com/Peoley199/HGhubX",
+      "description": "YellowFruit third-party client",
+      "language": "",
+      "topics": [],
+      "stars": 312,
+      "forks": 173,
+      "archived": false,
+      "homepage": "",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-11-12T12:43:39Z",
+      "starred_at": "2026-12-19T02:36:15Z"
+    },
     {
       "full_name": "JosssphZhou/poki",
       "name": "poki",
@@ -29,12 +45,12 @@
         "swift",
         "voice-assistant"
       ],
-      "stars": 2591,
-      "forks": 357,
+      "stars": 2876,
+      "forks": 400,
       "archived": false,
       "homepage": "https://poki.bot",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-14T13:52:06Z",
+      "pushed_at": "2026-12-21T05:41:14Z",
       "starred_at": "2026-12-05T14:59:18Z"
     },
     {
@@ -45,12 +61,12 @@
       "description": "Agent harness for learning difficult things.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 17938,
-      "forks": 2101,
+      "stars": 18691,
+      "forks": 2174,
       "archived": false,
       "homepage": "learnharness.ai",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-14T17:13:57Z",
+      "pushed_at": "2026-12-20T22:59:02Z",
       "starred_at": "2026-11-25T11:06:38Z"
     },
     {
@@ -61,12 +77,12 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "topics": [],
-      "stars": 36252,
-      "forks": 2819,
+      "stars": 36860,
+      "forks": 2855,
       "archived": false,
       "homepage": "http://astryx.atmeta.com",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:23:49Z",
+      "pushed_at": "2026-12-21T08:54:47Z",
       "starred_at": "2026-11-08T17:05:00Z"
     },
     {
@@ -86,12 +102,12 @@
         "llm",
         "mobile-agent"
       ],
-      "stars": 11386,
-      "forks": 2561,
+      "stars": 11890,
+      "forks": 2648,
       "archived": false,
       "homepage": "https://mikaphone.com",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T13:50:07Z",
+      "pushed_at": "2026-12-20T18:25:16Z",
       "starred_at": "2026-10-30T16:32:09Z"
     },
     {
@@ -123,8 +139,8 @@
         "xunlei-netdisk",
         "yidong-netdisk"
       ],
-      "stars": 43451,
-      "forks": 3100,
+      "stars": 43981,
+      "forks": 3120,
       "archived": false,
       "homepage": "https://github.com/hmjz100/LinkSwift/raw/main/%EF%BC%88%E6%94%B9%EF%BC%89%E7%BD%91%E7%9B%98%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js",
       "license": "AGPL-3.0",
@@ -139,7 +155,7 @@
       "description": "Unlock full speed FP16 tensor core of NVIDIA Turing GPUs",
       "language": "C",
       "topics": [],
-      "stars": 388,
+      "stars": 394,
       "forks": 64,
       "archived": false,
       "homepage": "",
@@ -155,8 +171,8 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "topics": [],
-      "stars": 23978,
-      "forks": 2483,
+      "stars": 24444,
+      "forks": 2525,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -179,12 +195,12 @@
         "self-hosted",
         "video-player"
       ],
-      "stars": 15988,
-      "forks": 1852,
+      "stars": 16126,
+      "forks": 1863,
       "archived": false,
       "homepage": "https://peach.video",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-14T01:46:52Z",
+      "pushed_at": "2026-12-21T01:47:09Z",
       "starred_at": "2026-10-24T06:14:46Z"
     },
     {
@@ -195,12 +211,12 @@
       "description": "",
       "language": "Go",
       "topics": [],
-      "stars": 2206,
-      "forks": 325,
+      "stars": 2241,
+      "forks": 327,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:01:53Z",
+      "pushed_at": "2026-12-21T08:00:50Z",
       "starred_at": "2026-10-22T07:57:55Z"
     },
     {
@@ -257,12 +273,12 @@
         "touhou",
         "typescript"
       ],
-      "stars": 499275,
-      "forks": 119877,
+      "stars": 506071,
+      "forks": 120845,
       "archived": false,
       "homepage": "https://rea.tools",
       "license": "MIT",
-      "pushed_at": "2026-12-14T16:16:29Z",
+      "pushed_at": "2026-12-21T06:39:09Z",
       "starred_at": "2026-10-13T04:09:54Z"
     },
     {
@@ -273,8 +289,8 @@
       "description": "",
       "language": "Rust",
       "topics": [],
-      "stars": 3863,
-      "forks": 394,
+      "stars": 3878,
+      "forks": 397,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -306,12 +322,12 @@
         "sqlite",
         "version-control"
       ],
-      "stars": 3253,
-      "forks": 196,
+      "stars": 3345,
+      "forks": 213,
       "archived": false,
       "homepage": "https://layerfs.ai/",
       "license": "MIT",
-      "pushed_at": "2026-12-14T15:26:19Z",
+      "pushed_at": "2026-12-21T08:11:48Z",
       "starred_at": "2026-10-11T13:38:45Z"
     },
     {
@@ -330,12 +346,12 @@
         "tech",
         "whiteboard"
       ],
-      "stars": 54140,
-      "forks": 4022,
+      "stars": 54466,
+      "forks": 4037,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-11-30T15:57:12Z",
+      "pushed_at": "2026-12-19T04:14:39Z",
       "starred_at": "2026-10-08T13:57:30Z"
     },
     {
@@ -346,7 +362,7 @@
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 681,
+      "stars": 680,
       "forks": 126,
       "archived": false,
       "homepage": "https://morluto.github.io/rea/",
@@ -362,12 +378,12 @@
       "description": "",
       "language": "Lean",
       "topics": [],
-      "stars": 20481,
-      "forks": 2223,
+      "stars": 21856,
+      "forks": 2313,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-12T17:28:33Z",
+      "pushed_at": "2026-12-20T01:19:38Z",
       "starred_at": "2026-10-07T14:17:23Z"
     },
     {
@@ -399,12 +415,12 @@
         "weightlifting",
         "workout-tracker"
       ],
-      "stars": 26636,
-      "forks": 3650,
+      "stars": 27184,
+      "forks": 3735,
       "archived": false,
       "homepage": "https://opengym.ch",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-13T21:54:22Z",
+      "pushed_at": "2026-12-20T16:48:22Z",
       "starred_at": "2026-10-06T16:00:19Z"
     },
     {
@@ -412,7 +428,7 @@
       "name": "e2e",
       "owner": "e2e-inc",
       "url": "https://github.com/e2e-inc/e2e",
-      "description": "Next generation e2e testing framework for web and mobile apps.",
+      "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
       "language": "TypeScript",
       "topics": [
         "agentic-testing",
@@ -432,12 +448,12 @@
         "ui-testing",
         "web"
       ],
-      "stars": 15103,
-      "forks": 872,
+      "stars": 15258,
+      "forks": 892,
       "archived": false,
       "homepage": "https://e2e.com",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:25:18Z",
+      "pushed_at": "2026-12-21T08:49:43Z",
       "starred_at": "2026-10-06T08:33:51Z"
     },
     {
@@ -448,8 +464,8 @@
       "description": "An image-to-world skillset for Claude.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 13104,
-      "forks": 1356,
+      "stars": 13130,
+      "forks": 1354,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -485,12 +501,12 @@
         "self-improving",
         "super-agent"
       ],
-      "stars": 6496,
-      "forks": 296,
+      "stars": 6474,
+      "forks": 307,
       "archived": false,
       "homepage": "https://raven.evermind.ai",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T15:37:08Z",
+      "pushed_at": "2026-12-21T08:28:58Z",
       "starred_at": "2026-10-05T18:08:35Z"
     },
     {
@@ -501,7 +517,7 @@
       "description": "Play Skyrim as a Minecraft player: Minecraft physics, inventory, blocks and combat inside Skyrim's world (SKSE plugin + Fabric mod).",
       "language": "C++",
       "topics": [],
-      "stars": 1294,
+      "stars": 1297,
       "forks": 97,
       "archived": false,
       "homepage": "",
@@ -526,8 +542,8 @@
         "translation",
         "vibe-coding"
       ],
-      "stars": 6574,
-      "forks": 521,
+      "stars": 6787,
+      "forks": 539,
       "archived": false,
       "homepage": "https://skills.sh/vinvcn/mattpocock-skills-zh-CN",
       "license": "MIT",
@@ -549,8 +565,8 @@
         "svg",
         "typescript"
       ],
-      "stars": 4929,
-      "forks": 325,
+      "stars": 5182,
+      "forks": 347,
       "archived": false,
       "homepage": "https://hairline.lucasmarkes.com",
       "license": "MIT",
@@ -585,8 +601,8 @@
         "termux-hacks",
         "termux-tool"
       ],
-      "stars": 21153,
-      "forks": 2870,
+      "stars": 21193,
+      "forks": 2884,
       "archived": true,
       "homepage": "",
       "license": "",
@@ -604,12 +620,12 @@
         "3d",
         "gaussian-splatting"
       ],
-      "stars": 2882,
-      "forks": 337,
+      "stars": 2935,
+      "forks": 343,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-09T23:35:31Z",
+      "pushed_at": "2026-12-16T13:49:16Z",
       "starred_at": "2026-10-03T13:25:20Z"
     },
     {
@@ -620,8 +636,8 @@
       "description": "An autoregressive character-level language model for making more things",
       "language": "Python",
       "topics": [],
-      "stars": 4646,
-      "forks": 1095,
+      "stars": 4661,
+      "forks": 1099,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -641,12 +657,12 @@
         "mcp-server",
         "python"
       ],
-      "stars": 25150,
-      "forks": 4244,
+      "stars": 25210,
+      "forks": 4289,
       "archived": false,
       "homepage": "https://py.sdk.modelcontextprotocol.io/",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:23:53Z",
+      "pushed_at": "2026-12-21T07:14:46Z",
       "starred_at": "2026-10-03T07:05:15Z"
     },
     {
@@ -657,12 +673,12 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "topics": [],
-      "stars": 63316,
-      "forks": 7098,
+      "stars": 67050,
+      "forks": 7503,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T10:37:42Z",
+      "pushed_at": "2026-12-20T23:42:34Z",
       "starred_at": "2026-10-03T06:59:19Z"
     },
     {
@@ -689,12 +705,12 @@
         "macos",
         "windows"
       ],
-      "stars": 48694,
-      "forks": 4567,
+      "stars": 50895,
+      "forks": 4829,
       "archived": false,
       "homepage": "https://usemagpie.ai",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:20:17Z",
+      "pushed_at": "2026-12-21T08:51:18Z",
       "starred_at": "2026-09-29T10:40:24Z"
     },
     {
@@ -720,12 +736,12 @@
         "tailwindcss",
         "ui"
       ],
-      "stars": 2455,
+      "stars": 2460,
       "forks": 334,
       "archived": false,
       "homepage": "https://chanhdai.com",
       "license": "MIT",
-      "pushed_at": "2026-12-14T14:46:13Z",
+      "pushed_at": "2026-12-21T06:59:41Z",
       "starred_at": "2026-09-29T10:15:57Z"
     },
     {
@@ -742,12 +758,12 @@
         "shadcn-admin",
         "shadcn-ui"
       ],
-      "stars": 17328,
-      "forks": 2589,
+      "stars": 17408,
+      "forks": 2591,
       "archived": false,
       "homepage": "https://shadcn-admin.netlify.app/",
       "license": "MIT",
-      "pushed_at": "2026-12-04T01:45:55Z",
+      "pushed_at": "2026-12-17T04:58:08Z",
       "starred_at": "2026-09-27T05:10:40Z"
     },
     {
@@ -758,8 +774,8 @@
       "description": "ComfyUI MiniMax H3 Director workflow",
       "language": "",
       "topics": [],
-      "stars": 1668,
-      "forks": 175,
+      "stars": 1675,
+      "forks": 177,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
@@ -774,12 +790,12 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 347039,
-      "forks": 29477,
+      "stars": 354144,
+      "forks": 30014,
       "archived": false,
       "homepage": "https://aihero.dev/skills",
       "license": "MIT",
-      "pushed_at": "2026-12-14T16:37:47Z",
+      "pushed_at": "2026-12-19T13:36:11Z",
       "starred_at": "2026-09-26T12:28:12Z"
     },
     {
@@ -797,12 +813,12 @@
         "motion",
         "product"
       ],
-      "stars": 5472,
-      "forks": 327,
+      "stars": 5524,
+      "forks": 325,
       "archived": false,
       "homepage": "https://libraries.dev",
       "license": "MIT",
-      "pushed_at": "2026-12-11T09:33:14Z",
+      "pushed_at": "2026-12-15T16:24:09Z",
       "starred_at": "2026-09-26T12:15:11Z"
     },
     {
@@ -820,12 +836,12 @@
         "harness",
         "repository-level-context"
       ],
-      "stars": 59416,
-      "forks": 4705,
+      "stars": 59734,
+      "forks": 4726,
       "archived": false,
       "homepage": "https://open-codereview.ai",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T16:24:34Z",
+      "pushed_at": "2026-12-21T08:37:55Z",
       "starred_at": "2026-09-25T05:36:21Z"
     },
     {
@@ -850,12 +866,12 @@
         "resources",
         "software"
       ],
-      "stars": 504803,
-      "forks": 57309,
+      "stars": 505736,
+      "forks": 57559,
       "archived": false,
       "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
       "license": "MIT",
-      "pushed_at": "2026-12-13T19:53:29Z",
+      "pushed_at": "2026-12-20T21:01:36Z",
       "starred_at": "2026-09-24T16:59:23Z"
     },
     {
@@ -872,12 +888,12 @@
         "design",
         "slop"
       ],
-      "stars": 126472,
-      "forks": 7732,
+      "stars": 129018,
+      "forks": 7890,
       "archived": false,
       "homepage": "https://impeccable.style",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:25:59Z",
+      "pushed_at": "2026-12-21T08:25:13Z",
       "starred_at": "2026-09-24T15:19:47Z"
     },
     {
@@ -888,12 +904,12 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "topics": [],
-      "stars": 14135,
-      "forks": 570,
+      "stars": 14360,
+      "forks": 576,
       "archived": false,
       "homepage": "https://interfaces.dev/magazine/skills",
       "license": "MIT",
-      "pushed_at": "2026-12-12T16:30:24Z",
+      "pushed_at": "2026-12-19T15:30:32Z",
       "starred_at": "2026-09-23T09:09:07Z"
     },
     {
@@ -901,15 +917,15 @@
       "name": "codex",
       "owner": "openai",
       "url": "https://github.com/openai/codex",
-      "description": "Lightweight coding agent that runs in your terminal",
+      "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "topics": [],
-      "stars": 138465,
-      "forks": 21919,
+      "stars": 139438,
+      "forks": 22069,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:12:49Z",
+      "pushed_at": "2026-12-21T06:43:39Z",
       "starred_at": "2026-09-22T18:45:39Z"
     },
     {
@@ -930,12 +946,12 @@
         "llm",
         "openai"
       ],
-      "stars": 95544,
-      "forks": 12836,
+      "stars": 95979,
+      "forks": 12917,
       "archived": false,
       "homepage": "https://openhands.dev",
       "license": "MIT",
-      "pushed_at": "2026-12-14T16:53:22Z",
+      "pushed_at": "2026-12-21T03:38:05Z",
       "starred_at": "2026-09-22T15:14:47Z"
     },
     {
@@ -946,8 +962,8 @@
       "description": "GGUF Quantization support for native ComfyUI models",
       "language": "Python",
       "topics": [],
-      "stars": 4339,
-      "forks": 474,
+      "stars": 4360,
+      "forks": 476,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
@@ -976,12 +992,12 @@
         "typed-decisions",
         "zero-shot"
       ],
-      "stars": 36351,
-      "forks": 3256,
+      "stars": 36454,
+      "forks": 3260,
       "archived": false,
       "homepage": "https://huggingface.co/convaiinnovations/laya",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-12T16:22:09Z",
+      "pushed_at": "2026-12-19T19:25:01Z",
       "starred_at": "2026-09-22T09:52:06Z"
     },
     {
@@ -992,12 +1008,12 @@
       "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
       "language": "HTML",
       "topics": [],
-      "stars": 79239,
-      "forks": 7026,
+      "stars": 79784,
+      "forks": 7075,
       "archived": false,
       "homepage": "https://eternity4719.github.io/HowToLiveBetter/",
       "license": "CC-BY-4.0",
-      "pushed_at": "2026-12-09T02:16:22Z",
+      "pushed_at": "2026-12-21T02:29:25Z",
       "starred_at": "2026-09-20T14:18:23Z"
     },
     {
@@ -1024,12 +1040,12 @@
         "tui",
         "typescript"
       ],
-      "stars": 41138,
-      "forks": 4880,
+      "stars": 41613,
+      "forks": 4976,
       "archived": false,
       "homepage": "https://omp.sh",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:10:09Z",
+      "pushed_at": "2026-12-21T07:20:43Z",
       "starred_at": "2026-09-20T08:23:44Z"
     },
     {
@@ -1040,12 +1056,12 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 127126,
-      "forks": 16505,
+      "stars": 127958,
+      "forks": 16651,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:15:33Z",
+      "pushed_at": "2026-12-21T08:40:46Z",
       "starred_at": "2026-09-19T15:31:36Z"
     },
     {
@@ -1056,12 +1072,12 @@
       "description": "Pi extension for async subagent delegation with truncation, artifacts, and session sharing",
       "language": "TypeScript",
       "topics": [],
-      "stars": 4355,
-      "forks": 888,
+      "stars": 4384,
+      "forks": 897,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-12T04:49:10Z",
+      "pushed_at": "2026-12-21T02:15:27Z",
       "starred_at": "2026-09-18T15:17:35Z"
     },
     {
@@ -1072,8 +1088,8 @@
       "description": "Interactive subagents for pi — spawn, orchestrate, and manage sub-agent sessions in cmux terminals",
       "language": "TypeScript",
       "topics": [],
-      "stars": 739,
-      "forks": 199,
+      "stars": 740,
+      "forks": 200,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -1088,8 +1104,8 @@
       "description": "My personal pi config.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1293,
-      "forks": 126,
+      "stars": 1301,
+      "forks": 125,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -1120,12 +1136,12 @@
         "pidesktop",
         "session-management"
       ],
-      "stars": 1281,
+      "stars": 1291,
       "forks": 153,
       "archived": false,
       "homepage": "https://pideck.caoayu.top",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:12:47Z",
+      "pushed_at": "2026-12-21T08:49:54Z",
       "starred_at": "2026-09-18T13:08:12Z"
     },
     {
@@ -1136,8 +1152,8 @@
       "description": "Fastest and cheapest web agent",
       "language": "Python",
       "topics": [],
-      "stars": 25059,
-      "forks": 1918,
+      "stars": 25111,
+      "forks": 1920,
       "archived": false,
       "homepage": "https://browser-use.com",
       "license": "MIT",
@@ -1163,12 +1179,12 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 213018,
-      "forks": 12780,
+      "stars": 217429,
+      "forks": 12820,
       "archived": false,
       "homepage": "https://ponytail.dev",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:23:51Z",
+      "pushed_at": "2026-12-14T17:44:57Z",
       "starred_at": "2026-09-17T15:00:50Z"
     },
     {
@@ -1200,12 +1216,12 @@
         "typescript",
         "vector-search"
       ],
-      "stars": 84310,
-      "forks": 9913,
+      "stars": 84846,
+      "forks": 9978,
       "archived": false,
       "homepage": "https://cognitum.one/ruPro",
       "license": "MIT",
-      "pushed_at": "2026-12-14T07:22:47Z",
+      "pushed_at": "2026-12-21T07:33:47Z",
       "starred_at": "2026-09-17T14:59:47Z"
     },
     {
@@ -1224,12 +1240,12 @@
         "tailwindcss",
         "typescript"
       ],
-      "stars": 24205,
-      "forks": 1365,
+      "stars": 24389,
+      "forks": 1381,
       "archived": false,
       "homepage": "https://magicui.design",
       "license": "MIT",
-      "pushed_at": "2026-12-14T15:22:04Z",
+      "pushed_at": "2026-12-20T23:46:28Z",
       "starred_at": "2026-09-17T08:17:36Z"
     },
     {
@@ -1277,12 +1293,12 @@
         "system-design",
         "visualization"
       ],
-      "stars": 110168,
-      "forks": 7607,
+      "stars": 112841,
+      "forks": 7774,
       "archived": false,
       "homepage": "https://archify.si",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T13:57:55Z",
+      "pushed_at": "2026-12-21T05:20:11Z",
       "starred_at": "2026-09-13T21:00:43Z"
     },
     {
@@ -1305,12 +1321,12 @@
         "dshdesktop",
         "harness"
       ],
-      "stars": 20779,
-      "forks": 717,
+      "stars": 20926,
+      "forks": 706,
       "archived": false,
       "homepage": "https://dshdesktop.com",
       "license": "MIT",
-      "pushed_at": "2026-12-14T12:29:26Z",
+      "pushed_at": "2026-12-21T08:36:37Z",
       "starred_at": "2026-09-12T05:24:09Z"
     },
     {
@@ -1321,12 +1337,12 @@
       "description": "A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback support. 抖音批量下载工具，支持视频、图集、合集、音乐(原声)。",
       "language": "Python",
       "topics": [],
-      "stars": 12863,
-      "forks": 1958,
+      "stars": 12909,
+      "forks": 1959,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-10T05:04:27Z",
+      "pushed_at": "2026-12-19T07:46:13Z",
       "starred_at": "2026-09-11T17:19:27Z"
     },
     {
@@ -1342,12 +1358,12 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 294968,
-      "forks": 37095,
+      "stars": 298120,
+      "forks": 37569,
       "archived": false,
       "homepage": "https://deepseek.com/harness",
       "license": "MIT",
-      "pushed_at": "2026-12-14T08:37:38Z",
+      "pushed_at": "2026-12-17T11:51:47Z",
       "starred_at": "2026-09-10T12:22:18Z"
     },
     {
@@ -1379,12 +1395,12 @@
         "personal-ai",
         "tui"
       ],
-      "stars": 2389,
-      "forks": 235,
+      "stars": 2414,
+      "forks": 237,
       "archived": false,
       "homepage": "https://memmy.bot",
       "license": "MIT",
-      "pushed_at": "2026-12-14T11:02:33Z",
+      "pushed_at": "2026-12-21T07:06:34Z",
       "starred_at": "2026-09-09T18:08:53Z"
     },
     {
@@ -1422,12 +1438,12 @@
         "skills",
         "workflow-automation"
       ],
-      "stars": 36672,
-      "forks": 3456,
+      "stars": 36802,
+      "forks": 3480,
       "archived": false,
       "homepage": "https://gpt-image2.canghe.ai",
       "license": "MIT",
-      "pushed_at": "2026-12-14T10:29:22Z",
+      "pushed_at": "2026-12-17T00:26:42Z",
       "starred_at": "2026-09-08T14:59:47Z"
     },
     {
@@ -1458,12 +1474,12 @@
         "resume",
         "zhipin"
       ],
-      "stars": 2363,
-      "forks": 210,
+      "stars": 2390,
+      "forks": 212,
       "archived": false,
       "homepage": "https://can4hou6joeng4.github.io/boss-agent-cli/",
       "license": "MIT",
-      "pushed_at": "2026-12-14T05:41:39Z",
+      "pushed_at": "2026-12-21T08:47:47Z",
       "starred_at": "2026-09-06T14:08:53Z"
     },
     {
@@ -1474,8 +1490,8 @@
       "description": "A multi-agent system that keeps running for ~100 hours and solve a very complicated coding or math problem that can be verified",
       "language": "",
       "topics": [],
-      "stars": 1778,
-      "forks": 131,
+      "stars": 1779,
+      "forks": 130,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -1496,8 +1512,8 @@
         "latex",
         "resume"
       ],
-      "stars": 8853,
-      "forks": 532,
+      "stars": 8866,
+      "forks": 533,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -1565,11 +1581,11 @@
         "writing-assistant"
       ],
       "stars": 6400,
-      "forks": 600,
+      "forks": 598,
       "archived": false,
       "homepage": "https://www.kun-agent.com",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-13T12:32:15Z",
+      "pushed_at": "2026-12-20T20:42:16Z",
       "starred_at": "2026-06-06T16:39:01Z"
     },
     {
@@ -1592,8 +1608,8 @@
         "swiss-design",
         "web-ppt"
       ],
-      "stars": 31319,
-      "forks": 2139,
+      "stars": 31570,
+      "forks": 2152,
       "archived": false,
       "homepage": "",
       "license": "AGPL-3.0",
@@ -1629,12 +1645,12 @@
         "opencode",
         "skills"
       ],
-      "stars": 58798,
-      "forks": 4089,
+      "stars": 59478,
+      "forks": 4126,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T16:22:59Z",
+      "pushed_at": "2026-12-14T17:54:00Z",
       "starred_at": "2026-04-14T17:36:39Z"
     },
     {
@@ -1661,7 +1677,7 @@
       "description": "Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.    ",
       "language": "HTML",
       "topics": [],
-      "stars": 7745,
+      "stars": 7781,
       "forks": 592,
       "archived": false,
       "homepage": "",
@@ -1698,12 +1714,12 @@
         "sqlite",
         "supermemory"
       ],
-      "stars": 122896,
-      "forks": 10760,
+      "stars": 123647,
+      "forks": 10898,
       "archived": false,
       "homepage": "https://claude-mem.ai",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:23:43Z",
+      "pushed_at": "2026-12-21T08:45:57Z",
       "starred_at": "2026-04-13T15:35:24Z"
     },
     {
@@ -1728,12 +1744,12 @@
         "nous-research",
         "openai"
       ],
-      "stars": 272130,
-      "forks": 62501,
+      "stars": 275020,
+      "forks": 62877,
       "archived": false,
       "homepage": "https://hermesagent.com",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-14T17:22:14Z",
+      "pushed_at": "2026-12-21T08:53:30Z",
       "starred_at": "2026-04-07T13:21:36Z"
     },
     {
@@ -1761,12 +1777,12 @@
         "playwright",
         "web-automation"
       ],
-      "stars": 33446,
-      "forks": 3272,
+      "stars": 33678,
+      "forks": 3277,
       "archived": false,
       "homepage": "https://opencli.info/",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T01:22:58Z",
+      "pushed_at": "2026-12-21T08:02:13Z",
       "starred_at": "2026-04-04T19:03:20Z"
     },
     {
@@ -1783,12 +1799,12 @@
         "cursor",
         "subscription"
       ],
-      "stars": 4702,
-      "forks": 587,
+      "stars": 4740,
+      "forks": 592,
       "archived": false,
       "homepage": "https://www.openusage.ai",
       "license": "MIT",
-      "pushed_at": "2026-12-12T08:45:08Z",
+      "pushed_at": "2026-12-20T04:15:15Z",
       "starred_at": "2026-04-02T20:38:43Z"
     },
     {
@@ -1799,12 +1815,12 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "topics": [],
-      "stars": 194492,
-      "forks": 106722,
+      "stars": 194229,
+      "forks": 106538,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:07:40Z",
+      "pushed_at": "2026-12-21T08:22:44Z",
       "starred_at": "2026-03-31T13:38:33Z"
     },
     {
@@ -1821,12 +1837,12 @@
         "code-review",
         "codex"
       ],
-      "stars": 144005,
-      "forks": 21387,
+      "stars": 145192,
+      "forks": 21484,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:26:17Z",
+      "pushed_at": "2026-12-21T08:54:42Z",
       "starred_at": "2026-03-20T18:39:57Z"
     },
     {
@@ -1845,8 +1861,8 @@
         "stealth",
         "web-scraping"
       ],
-      "stars": 10652,
-      "forks": 788,
+      "stars": 10664,
+      "forks": 787,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -1877,7 +1893,7 @@
       "description": "This guide is designed for OpenClaw itself (Agent-facing), not as a traditional human-only hardening checklist.",
       "language": "Shell",
       "topics": [],
-      "stars": 2826,
+      "stars": 2824,
       "forks": 194,
       "archived": false,
       "homepage": "",
@@ -1907,12 +1923,12 @@
         "palantir",
         "situation"
       ],
-      "stars": 94706,
-      "forks": 14916,
+      "stars": 95899,
+      "forks": 14677,
       "archived": false,
       "homepage": "https://www.worldmonitor.app",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-14T17:11:58Z",
+      "pushed_at": "2026-12-21T07:17:13Z",
       "starred_at": "2026-03-05T03:41:47Z"
     },
     {
@@ -1944,12 +1960,12 @@
         "webscraping",
         "xpath"
       ],
-      "stars": 109416,
-      "forks": 11538,
+      "stars": 110124,
+      "forks": 11628,
       "archived": false,
       "homepage": "https://scrapling.readthedocs.io/en/latest/",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-13T18:50:10Z",
+      "pushed_at": "2026-12-19T17:37:16Z",
       "starred_at": "2026-03-05T03:36:13Z"
     },
     {
@@ -1961,32 +1977,32 @@
       "language": "Python",
       "topics": [
         "agent-skills",
+        "ai-agents",
         "artificial-intelligence",
         "automation",
-        "bot",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
         "codex",
-        "command-line",
-        "data-science",
-        "dsh",
-        "dsh-plugin",
-        "golang",
+        "cursor",
         "instagram",
         "llms",
-        "nlp",
+        "mcp-server",
+        "openclaw",
         "osint",
         "python3",
         "reddit",
-        "terminal",
         "tiktok",
         "twitter",
         "youtube"
       ],
-      "stars": 84386,
-      "forks": 7640,
+      "stars": 86300,
+      "forks": 7829,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T16:04:10Z",
+      "pushed_at": "2026-12-21T06:34:52Z",
       "starred_at": "2026-03-05T02:45:48Z"
     },
     {
@@ -2026,8 +2042,8 @@
         "openclaw",
         "openclaw-skills"
       ],
-      "stars": 54247,
-      "forks": 5110,
+      "stars": 54371,
+      "forks": 5113,
       "archived": false,
       "homepage": "https://clawskills.sh/",
       "license": "MIT",
@@ -2050,12 +2066,12 @@
         "own-your-data",
         "personal"
       ],
-      "stars": 396162,
-      "forks": 83276,
+      "stars": 396552,
+      "forks": 83253,
       "archived": false,
       "homepage": "https://openclaw.ai",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:26:43Z",
+      "pushed_at": "2026-12-21T08:55:57Z",
       "starred_at": "2026-02-27T04:07:54Z"
     },
     {
@@ -2075,12 +2091,12 @@
         "mcp-server",
         "puppeteer"
       ],
-      "stars": 63624,
-      "forks": 5045,
+      "stars": 64030,
+      "forks": 4628,
       "archived": false,
       "homepage": "https://developer.chrome.com/docs/devtools/agents",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-14T10:00:19Z",
+      "pushed_at": "2026-12-21T08:26:00Z",
       "starred_at": "2025-11-20T14:34:02Z"
     },
     {
@@ -2096,12 +2112,12 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "stars": 66400,
-      "forks": 3372,
+      "stars": 66762,
+      "forks": 3418,
       "archived": false,
       "homepage": "https://context7.com",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:12:51Z",
+      "pushed_at": "2026-12-21T08:41:56Z",
       "starred_at": "2025-11-20T14:34:00Z"
     },
     {
@@ -2118,12 +2134,12 @@
         "svg-generator",
         "svg-mcp"
       ],
-      "stars": 108,
+      "stars": 107,
       "forks": 18,
       "archived": false,
       "homepage": "https://yaroslavboiko.com",
       "license": "MIT",
-      "pushed_at": "2026-12-12T19:57:17Z",
+      "pushed_at": "2026-12-19T20:34:03Z",
       "starred_at": "2025-11-20T14:31:33Z"
     },
     {
@@ -2154,8 +2170,8 @@
         "gpt",
         "vibe-coding"
       ],
-      "stars": 3626,
-      "forks": 528,
+      "stars": 3628,
+      "forks": 532,
       "archived": false,
       "homepage": "http://eat.lz-t.top",
       "license": "",
@@ -2170,8 +2186,8 @@
       "description": "一个批量添加相机机型和拍摄参数的工具，后续「可能」添加其他功能。",
       "language": "Python",
       "topics": [],
-      "stars": 1870,
-      "forks": 192,
+      "stars": 1871,
+      "forks": 191,
       "archived": false,
       "homepage": "https://lsvm.xyz/2023/02/semi-utils-intro/",
       "license": "Apache-2.0",
@@ -2198,8 +2214,8 @@
         "kotlin-multiplatform",
         "webassembly"
       ],
-      "stars": 46387,
-      "forks": 2189,
+      "stars": 46668,
+      "forks": 2196,
       "archived": false,
       "homepage": "https://gkd.li",
       "license": "GPL-3.0",
@@ -2220,7 +2236,7 @@
         "llm",
         "rag"
       ],
-      "stars": 15183,
+      "stars": 15189,
       "forks": 1561,
       "archived": false,
       "homepage": "https://docs.easy-dataset.com",
@@ -2236,8 +2252,8 @@
       "description": "macOS Adobe apps download & installer",
       "language": "Swift",
       "topics": [],
-      "stars": 3745,
-      "forks": 178,
+      "stars": 3762,
+      "forks": 179,
       "archived": false,
       "homepage": "",
       "license": "GPL-3.0",
@@ -2249,7 +2265,7 @@
       "name": "WeClone",
       "owner": "xming521",
       "url": "https://github.com/xming521/WeClone",
-      "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
+      "description": "🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。",
       "language": "Python",
       "topics": [
         "agent",
@@ -2262,12 +2278,12 @@
         "personal-ai",
         "telegram"
       ],
-      "stars": 18480,
-      "forks": 1547,
+      "stars": 18491,
+      "forks": 1546,
       "archived": false,
       "homepage": "https://weclone.love",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-11T15:21:42Z",
+      "pushed_at": "2026-12-20T11:07:41Z",
       "starred_at": "2025-05-11T16:27:36Z"
     },
     {
@@ -2286,8 +2302,8 @@
         "openai",
         "pdf"
       ],
-      "stars": 201846,
-      "forks": 15465,
+      "stars": 203209,
+      "forks": 15618,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -2319,12 +2335,12 @@
         "tensorflow-lite",
         "visualizer"
       ],
-      "stars": 33792,
-      "forks": 3204,
+      "stars": 33806,
+      "forks": 3209,
       "archived": false,
       "homepage": "https://netron.app",
       "license": "MIT",
-      "pushed_at": "2026-12-12T16:15:29Z",
+      "pushed_at": "2026-12-20T23:03:44Z",
       "starred_at": "2025-04-09T07:50:26Z"
     },
     {
@@ -2335,8 +2351,8 @@
       "description": "中文文本分类，TextCNN，TextRNN，FastText，TextRCNN，BiLSTM_Attention，DPCNN，Transformer，基于pytorch，开箱即用。",
       "language": "Python",
       "topics": [],
-      "stars": 5732,
-      "forks": 1244,
+      "stars": 5733,
+      "forks": 1243,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -2352,7 +2368,7 @@
       "language": "Python",
       "topics": [],
       "stars": 4438,
-      "forks": 916,
+      "forks": 915,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -2418,12 +2434,12 @@
         "windows",
         "windows-sandbox"
       ],
-      "stars": 35745,
-      "forks": 2675,
+      "stars": 36632,
+      "forks": 2778,
       "archived": false,
       "homepage": "https://cua.ai",
       "license": "MIT",
-      "pushed_at": "2026-12-14T17:17:57Z",
+      "pushed_at": "2026-12-21T08:53:32Z",
       "starred_at": "2025-03-31T07:14:22Z"
     },
     {
@@ -2471,8 +2487,8 @@
       "description": "R18 Resource Search & Management Tool",
       "language": "Vue",
       "topics": [],
-      "stars": 2750,
-      "forks": 273,
+      "stars": 2755,
+      "forks": 271,
       "archived": false,
       "homepage": "https://avhub.vercel.app",
       "license": "Apache-2.0",
@@ -2551,8 +2567,8 @@
         "retrieval-augmented-generation",
         "webui"
       ],
-      "stars": 9206,
-      "forks": 1152,
+      "stars": 9216,
+      "forks": 1194,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
@@ -2587,12 +2603,12 @@
         "spot-instances",
         "tpu"
       ],
-      "stars": 10970,
-      "forks": 1410,
+      "stars": 10997,
+      "forks": 1427,
       "archived": false,
       "homepage": "https://skypilot.ai/",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T13:57:21Z",
+      "pushed_at": "2026-12-21T08:39:01Z",
       "starred_at": "2025-02-27T15:37:55Z"
     },
     {
@@ -2600,7 +2616,7 @@
       "name": "HanLP",
       "owner": "hankcs",
       "url": "https://github.com/hankcs/HanLP",
-      "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+      "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
       "language": "Python",
       "topics": [
         "dependency-parser",
@@ -2613,11 +2629,11 @@
         "text-classification"
       ],
       "stars": 36555,
-      "forks": 10848,
+      "forks": 10839,
       "archived": false,
-      "homepage": "https://hanlp.hankcs.com/en/",
+      "homepage": "https://hanlp.hankcs.com/",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-12T05:04:30Z",
+      "pushed_at": "2026-12-21T08:04:36Z",
       "starred_at": "2025-02-26T13:53:32Z"
     },
     {
@@ -2629,7 +2645,7 @@
       "language": "",
       "topics": [],
       "stars": 5556,
-      "forks": 2223,
+      "forks": 2222,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -2644,8 +2660,8 @@
       "description": "auto sign cursor",
       "language": "Python",
       "topics": [],
-      "stars": 9684,
-      "forks": 1488,
+      "stars": 9675,
+      "forks": 1486,
       "archived": true,
       "homepage": "https://cursor-auto-free-doc.vercel.app",
       "license": "",
@@ -2733,7 +2749,7 @@
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T00:09:41Z",
+      "pushed_at": "2026-12-21T00:07:21Z",
       "starred_at": "2025-02-22T04:18:39Z"
     },
     {
@@ -2780,12 +2796,12 @@
         "transformer",
         "vlm"
       ],
-      "stars": 169812,
-      "forks": 35499,
+      "stars": 170079,
+      "forks": 35553,
       "archived": false,
       "homepage": "https://huggingface.co/transformers",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:12:25Z",
+      "pushed_at": "2026-12-21T01:06:30Z",
       "starred_at": "2025-02-19T10:03:47Z"
     },
     {
@@ -2796,8 +2812,8 @@
       "description": "复现大模型相关算法及一些学习记录",
       "language": "Python",
       "topics": [],
-      "stars": 3572,
-      "forks": 473,
+      "stars": 3571,
+      "forks": 472,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -2818,7 +2834,7 @@
         "llm-interview",
         "llm-interview-code"
       ],
-      "stars": 623,
+      "stars": 622,
       "forks": 30,
       "archived": false,
       "homepage": "https://yuanchaofa.com/hands-on-code/",
@@ -2842,8 +2858,8 @@
         "oreilly",
         "oreilly-books"
       ],
-      "stars": 30669,
-      "forks": 6942,
+      "stars": 30707,
+      "forks": 6949,
       "archived": false,
       "homepage": "https://www.llm-book.com/",
       "license": "Apache-2.0",
@@ -2863,8 +2879,8 @@
         "hans-on-llms",
         "llms"
       ],
-      "stars": 3059,
-      "forks": 327,
+      "stars": 3066,
+      "forks": 326,
       "archived": false,
       "homepage": "https://yuanchaofa.com",
       "license": "Apache-2.0",
@@ -2879,8 +2895,8 @@
       "description": "",
       "language": "",
       "topics": [],
-      "stars": 92089,
-      "forks": 11652,
+      "stars": 92106,
+      "forks": 11654,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -2895,8 +2911,8 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 105033,
-      "forks": 16743,
+      "stars": 105048,
+      "forks": 16740,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -2916,8 +2932,8 @@
         "llm-zero-to-hero",
         "llm101"
       ],
-      "stars": 2336,
-      "forks": 157,
+      "stars": 2337,
+      "forks": 156,
       "archived": false,
       "homepage": "https://yuanchaofa.com/llms-zero-to-hero/",
       "license": "Apache-2.0",
@@ -2937,12 +2953,12 @@
         "typesetting",
         "typst"
       ],
-      "stars": 57943,
-      "forks": 1841,
+      "stars": 57992,
+      "forks": 1853,
       "archived": false,
       "homepage": "https://typst.app",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T07:08:54Z",
+      "pushed_at": "2026-12-20T19:26:08Z",
       "starred_at": "2025-01-26T05:23:37Z"
     },
     {
@@ -2966,12 +2982,12 @@
         "yt-dlp",
         "yt-dlp-gui"
       ],
-      "stars": 11592,
-      "forks": 573,
+      "stars": 11705,
+      "forks": 581,
       "archived": false,
       "homepage": "https://ytdlnis.org",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-14T02:13:05Z",
+      "pushed_at": "2026-12-21T02:12:54Z",
       "starred_at": "2025-01-02T06:31:55Z"
     },
     {
@@ -2992,12 +3008,12 @@
         "vless",
         "vmess"
       ],
-      "stars": 17991,
-      "forks": 2847,
+      "stars": 18009,
+      "forks": 2846,
       "archived": false,
       "homepage": "https://netchx.github.io/",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-14T15:57:43Z",
+      "pushed_at": "2026-12-20T16:07:04Z",
       "starred_at": "2024-12-31T01:48:11Z"
     },
     {
@@ -3012,8 +3028,8 @@
         "v2ray",
         "vmess"
       ],
-      "stars": 29984,
-      "forks": 16456,
+      "stars": 29996,
+      "forks": 16445,
       "archived": false,
       "homepage": "https://233boy.com/v2ray/v2ray-script/",
       "license": "GPL-3.0",
@@ -3031,7 +3047,7 @@
         "conversational-ai"
       ],
       "stars": 135,
-      "forks": 34,
+      "forks": 35,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
@@ -3088,7 +3104,7 @@
       "description": "通过阅读网上的资料代码，进行自我加工，努力实现常用的机器学习算法。实现算法有KNN、Kmeans、EM、Perceptron、决策树、逻辑回归、svm、adaboost、朴素贝叶斯",
       "language": "Python",
       "topics": [],
-      "stars": 739,
+      "stars": 738,
       "forks": 265,
       "archived": false,
       "homepage": "",
@@ -3113,12 +3129,12 @@
         "swiftui",
         "window-management"
       ],
-      "stars": 12128,
-      "forks": 296,
+      "stars": 12149,
+      "forks": 294,
       "archived": false,
       "homepage": "",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-05T03:28:43Z",
+      "pushed_at": "2026-12-21T06:01:08Z",
       "starred_at": "2024-08-07T14:31:50Z"
     },
     {
@@ -3129,12 +3145,12 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 56301,
-      "forks": 6915,
+      "stars": 56582,
+      "forks": 6962,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-10T16:19:04Z",
+      "pushed_at": "2026-12-15T18:39:55Z",
       "starred_at": "2024-07-16T01:33:30Z"
     },
     {
@@ -3158,8 +3174,8 @@
         "smo",
         "svm"
       ],
-      "stars": 10429,
-      "forks": 5034,
+      "stars": 10433,
+      "forks": 5032,
       "archived": false,
       "homepage": "https://cuijiahua.com/blog/ml/",
       "license": "",
@@ -3180,7 +3196,7 @@
         "macos",
         "smc"
       ],
-      "stars": 2196,
+      "stars": 2194,
       "forks": 102,
       "archived": false,
       "homepage": "",
@@ -3229,12 +3245,12 @@
         "python",
         "rag"
       ],
-      "stars": 24431,
-      "forks": 2680,
+      "stars": 24448,
+      "forks": 2676,
       "archived": false,
       "homepage": "",
       "license": "",
-      "pushed_at": "2026-09-20T00:41:31Z",
+      "pushed_at": "2026-12-19T08:34:36Z",
       "starred_at": "2024-04-21T13:54:48Z"
     },
     {
@@ -3251,7 +3267,7 @@
         "reinforcement-learning",
         "tpu"
       ],
-      "stars": 17469,
+      "stars": 17470,
       "forks": 3817,
       "archived": true,
       "homepage": "",
@@ -3274,7 +3290,7 @@
         "nlp",
         "pytorch"
       ],
-      "stars": 9840,
+      "stars": 9842,
       "forks": 2095,
       "archived": false,
       "homepage": "",
@@ -3296,8 +3312,8 @@
         "nlp",
         "tensorflow"
       ],
-      "stars": 40003,
-      "forks": 9633,
+      "stars": 39999,
+      "forks": 9624,
       "archived": true,
       "homepage": "https://arxiv.org/abs/1810.04805",
       "license": "Apache-2.0",
@@ -3318,7 +3334,7 @@
         "pytorch",
         "transformer"
       ],
-      "stars": 6524,
+      "stars": 6523,
       "forks": 1300,
       "archived": false,
       "homepage": "",
@@ -3336,8 +3352,8 @@
       "topics": [
         "echarts"
       ],
-      "stars": 1819,
-      "forks": 701,
+      "stars": 1818,
+      "forks": 699,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -3352,8 +3368,8 @@
       "description": "A little word cloud generator in Python",
       "language": "Python",
       "topics": [],
-      "stars": 10543,
-      "forks": 2310,
+      "stars": 10544,
+      "forks": 2309,
       "archived": false,
       "homepage": "https://amueller.github.io/word_cloud",
       "license": "MIT",
@@ -3389,12 +3405,12 @@
         "rag",
         "typescript"
       ],
-      "stars": 150796,
-      "forks": 25291,
+      "stars": 151017,
+      "forks": 25353,
       "archived": false,
       "homepage": "https://docs.langchain.com/langchain/",
       "license": "MIT",
-      "pushed_at": "2026-12-14T16:54:10Z",
+      "pushed_at": "2026-12-21T08:40:13Z",
       "starred_at": "2024-04-01T03:37:35Z"
     },
     {
@@ -3415,7 +3431,7 @@
         "transformer",
         "tutorial"
       ],
-      "stars": 14933,
+      "stars": 14936,
       "forks": 3910,
       "archived": false,
       "homepage": "https://www.reddit.com/r/MachineLearning/comments/amfinl/project_nlptutoral_repository_who_is_studying/",
@@ -3449,12 +3465,12 @@
         "surge",
         "v2ray"
       ],
-      "stars": 29750,
-      "forks": 2232,
+      "stars": 29822,
+      "forks": 2230,
       "archived": false,
       "homepage": "",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-13T22:35:18Z",
+      "pushed_at": "2026-12-20T22:36:35Z",
       "starred_at": "2024-03-05T02:09:31Z"
     },
     {
@@ -3480,12 +3496,12 @@
         "ollama",
         "qwen"
       ],
-      "stars": 190218,
-      "forks": 19603,
+      "stars": 190910,
+      "forks": 19762,
       "archived": false,
       "homepage": "https://ollama.com",
       "license": "MIT",
-      "pushed_at": "2026-12-13T19:51:45Z",
+      "pushed_at": "2026-12-21T08:50:16Z",
       "starred_at": "2024-03-03T01:13:01Z"
     },
     {
@@ -3500,8 +3516,8 @@
         "numpy",
         "pandas"
       ],
-      "stars": 9032,
-      "forks": 2720,
+      "stars": 9029,
+      "forks": 2719,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -3520,7 +3536,7 @@
         "paper",
         "reading-list"
       ],
-      "stars": 34196,
+      "stars": 34209,
       "forks": 2804,
       "archived": false,
       "homepage": "",
@@ -3543,11 +3559,11 @@
         "v2ray"
       ],
       "stars": 3789,
-      "forks": 594,
+      "forks": 592,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-07T06:21:37Z",
+      "pushed_at": "2026-12-18T14:56:22Z",
       "starred_at": "2024-02-24T08:55:04Z"
     },
     {
@@ -3578,7 +3594,7 @@
         "leetcode"
       ],
       "stars": 20070,
-      "forks": 2737,
+      "forks": 2734,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -3598,8 +3614,8 @@
         "pyqt",
         "wechat"
       ],
-      "stars": 42375,
-      "forks": 5426,
+      "stars": 42380,
+      "forks": 5425,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -3625,7 +3641,7 @@
       "archived": false,
       "homepage": "https://apvarun.github.io/graphize",
       "license": "MIT",
-      "pushed_at": "2026-12-14T01:52:18Z",
+      "pushed_at": "2026-12-21T01:52:14Z",
       "starred_at": "2024-02-03T04:00:54Z"
     },
     {
@@ -3648,8 +3664,8 @@
         "telegraph",
         "upload-images"
       ],
-      "stars": 4711,
-      "forks": 8820,
+      "stars": 4709,
+      "forks": 8813,
       "archived": false,
       "homepage": "https://im.gurl.eu.org",
       "license": "CC0-1.0",
@@ -3664,7 +3680,7 @@
       "description": "🥊  Free & Unlimited Image Hosting",
       "language": "JavaScript",
       "topics": [],
-      "stars": 646,
+      "stars": 642,
       "forks": 184,
       "archived": true,
       "homepage": "https://images.mingming.dev",
@@ -3687,12 +3703,12 @@
         "sso",
         "token"
       ],
-      "stars": 19133,
-      "forks": 2919,
+      "stars": 19137,
+      "forks": 2920,
       "archived": false,
       "homepage": "https://sa-token.com",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-10T12:59:21Z",
+      "pushed_at": "2026-12-16T19:44:51Z",
       "starred_at": "2024-01-29T12:22:14Z"
     },
     {
@@ -3711,8 +3727,8 @@
         "open-source",
         "opensource"
       ],
-      "stars": 5268,
-      "forks": 224,
+      "stars": 5277,
+      "forks": 226,
       "archived": false,
       "homepage": "",
       "license": "CC-BY-SA-4.0",
@@ -3747,12 +3763,12 @@
         "tokenizer",
         "transformers"
       ],
-      "stars": 109976,
-      "forks": 17006,
+      "stars": 110293,
+      "forks": 17072,
       "archived": false,
       "homepage": "https://amzn.to/4fqvn0D",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-10T20:07:49Z",
+      "pushed_at": "2026-12-17T03:22:48Z",
       "starred_at": "2024-01-29T00:12:46Z"
     },
     {
@@ -3815,7 +3831,7 @@
         "vit"
       ],
       "stars": 16654,
-      "forks": 1302,
+      "forks": 1301,
       "archived": false,
       "homepage": "https://lukas-blecher.github.io/LaTeX-OCR/",
       "license": "MIT",
@@ -3831,7 +3847,7 @@
       "language": "Python",
       "topics": [],
       "stars": 3137,
-      "forks": 503,
+      "forks": 502,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -3857,12 +3873,12 @@
         "open-source",
         "tutorial"
       ],
-      "stars": 57173,
-      "forks": 114063,
+      "stars": 57262,
+      "forks": 114315,
       "archived": false,
       "homepage": "https://firstcontributions.github.io",
       "license": "MIT",
-      "pushed_at": "2026-12-03T17:03:34Z",
+      "pushed_at": "2026-12-21T08:21:14Z",
       "starred_at": "2023-11-21T01:28:28Z"
     },
     {
@@ -3873,7 +3889,7 @@
       "description": "重新分类 Leetcode 高频题",
       "language": "",
       "topics": [],
-      "stars": 1328,
+      "stars": 1327,
       "forks": 252,
       "archived": false,
       "homepage": "",
@@ -3894,12 +3910,12 @@
         "package-manager",
         "python"
       ],
-      "stars": 8130,
-      "forks": 459,
+      "stars": 8132,
+      "forks": 461,
       "archived": false,
       "homepage": "https://mamba.readthedocs.io",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-11-19T10:56:34Z",
+      "pushed_at": "2026-12-18T16:13:58Z",
       "starred_at": "2023-11-18T05:09:15Z"
     },
     {
@@ -3922,12 +3938,12 @@
         "slack",
         "webrtc"
       ],
-      "stars": 46580,
-      "forks": 14252,
+      "stars": 46694,
+      "forks": 14316,
       "archived": false,
       "homepage": "https://rocketchat.com",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-14T17:24:46Z",
+      "pushed_at": "2026-12-21T08:54:31Z",
       "starred_at": "2023-11-15T00:16:02Z"
     },
     {
@@ -3942,7 +3958,7 @@
         "machine-learning",
         "pumpkin-book"
       ],
-      "stars": 26208,
+      "stars": 26212,
       "forks": 4778,
       "archived": false,
       "homepage": "",
@@ -3969,7 +3985,7 @@
         "tensorflow-examples",
         "tensorflow-tutorials"
       ],
-      "stars": 6336,
+      "stars": 6334,
       "forks": 2169,
       "archived": false,
       "homepage": "",
@@ -3992,8 +4008,8 @@
         "gpt-4",
         "research-project"
       ],
-      "stars": 33621,
-      "forks": 3437,
+      "stars": 33610,
+      "forks": 3431,
       "archived": false,
       "homepage": "",
       "license": "NOASSERTION",
@@ -4024,8 +4040,8 @@
       "description": "Stable Diffusion with Core ML on Apple Silicon",
       "language": "Python",
       "topics": [],
-      "stars": 17963,
-      "forks": 1073,
+      "stars": 17965,
+      "forks": 1074,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -4044,8 +4060,8 @@
         "macos",
         "stable-diffusion"
       ],
-      "stars": 13596,
-      "forks": 727,
+      "stars": 13597,
+      "forks": 728,
       "archived": false,
       "homepage": "https://diffusionbee.com",
       "license": "AGPL-3.0",
@@ -4062,8 +4078,8 @@
       "topics": [
         "deeplearning-ai"
       ],
-      "stars": 21312,
-      "forks": 6137,
+      "stars": 21322,
+      "forks": 6134,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -4087,8 +4103,8 @@
         "tensorflow",
         "tensorflow2"
       ],
-      "stars": 13194,
-      "forks": 3992,
+      "stars": 13188,
+      "forks": 3991,
       "archived": false,
       "homepage": "http://www.ai101edu.com",
       "license": "",
@@ -4104,7 +4120,7 @@
       "language": "Jupyter Notebook",
       "topics": [],
       "stars": 1772,
-      "forks": 580,
+      "forks": 579,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -4126,8 +4142,8 @@
         "tts",
         "voice-cloning"
       ],
-      "stars": 60275,
-      "forks": 9344,
+      "stars": 60287,
+      "forks": 9343,
       "archived": false,
       "homepage": "",
       "license": "NOASSERTION",
@@ -4168,8 +4184,8 @@
         "seed",
         "spring-boot"
       ],
-      "stars": 9667,
-      "forks": 3696,
+      "stars": 9664,
+      "forks": 3690,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -4189,12 +4205,12 @@
         "redis-gui",
         "redis-gui-client"
       ],
-      "stars": 8970,
-      "forks": 498,
+      "stars": 8975,
+      "forks": 497,
       "archived": false,
       "homepage": "https://redis.io/insight/",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-14T14:17:39Z",
+      "pushed_at": "2026-12-21T00:09:38Z",
       "starred_at": "2023-09-27T09:20:18Z"
     },
     {
@@ -4226,8 +4242,8 @@
         "visual-programming",
         "walking"
       ],
-      "stars": 5647,
-      "forks": 675,
+      "stars": 5658,
+      "forks": 676,
       "archived": false,
       "homepage": "https://www.petoi.com",
       "license": "MIT",
@@ -4265,7 +4281,7 @@
         "theme"
       ],
       "stars": 972,
-      "forks": 282,
+      "forks": 281,
       "archived": false,
       "homepage": "https://xianmin.github.io/hugo-theme-jane/",
       "license": "MIT",
@@ -4300,12 +4316,12 @@
         "transformers",
         "yolo"
       ],
-      "stars": 13864,
-      "forks": 3971,
+      "stars": 13904,
+      "forks": 4004,
       "archived": false,
       "homepage": "https://docs.openvino.ai",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T17:11:19Z",
+      "pushed_at": "2026-12-21T08:49:18Z",
       "starred_at": "2023-08-27T06:42:18Z"
     },
     {
@@ -4324,8 +4340,8 @@
         "swiftui",
         "wine"
       ],
-      "stars": 15025,
-      "forks": 654,
+      "stars": 15023,
+      "forks": 655,
       "archived": true,
       "homepage": "https://getwhisky.app",
       "license": "GPL-3.0",
@@ -4361,8 +4377,8 @@
         "react-hooks",
         "typescript"
       ],
-      "stars": 36140,
-      "forks": 3306,
+      "stars": 36160,
+      "forks": 3312,
       "archived": false,
       "homepage": "https://refine.dev",
       "license": "MIT",
@@ -4381,12 +4397,12 @@
         "mybatis",
         "sql"
       ],
-      "stars": 20430,
-      "forks": 12808,
+      "stars": 20427,
+      "forks": 12809,
       "archived": false,
       "homepage": "http://mybatis.github.io/mybatis-3/",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T03:31:21Z",
+      "pushed_at": "2026-12-20T20:22:00Z",
       "starred_at": "2023-08-11T08:02:46Z"
     },
     {
@@ -4426,8 +4442,8 @@
         "typing-practice",
         "typingspeedtest"
       ],
-      "stars": 24196,
-      "forks": 2770,
+      "stars": 24267,
+      "forks": 2777,
       "archived": false,
       "homepage": "https://qwerty.kaiyi.cool/",
       "license": "GPL-3.0",
@@ -4442,7 +4458,7 @@
       "description": "清华大学飞跃手册",
       "language": "",
       "topics": [],
-      "stars": 467,
+      "stars": 468,
       "forks": 29,
       "archived": false,
       "homepage": "https://feiyue.online/",
@@ -4468,8 +4484,8 @@
         "web",
         "xkcoding"
       ],
-      "stars": 34004,
-      "forks": 10790,
+      "stars": 33999,
+      "forks": 10788,
       "archived": false,
       "homepage": "https://parg.co/UZM",
       "license": "MIT",
@@ -4491,8 +4507,8 @@
         "spring-data-jpa",
         "springboot"
       ],
-      "stars": 5261,
-      "forks": 1382,
+      "stars": 5260,
+      "forks": 1381,
       "archived": false,
       "homepage": "https://snailclimb.gitee.io/springboot-guide/#/",
       "license": "Apache-2.0",
@@ -4532,8 +4548,8 @@
         "wireshark",
         "wireshark-http"
       ],
-      "stars": 5238,
-      "forks": 1223,
+      "stars": 5242,
+      "forks": 1222,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -4557,8 +4573,8 @@
         "python",
         "tcp"
       ],
-      "stars": 18688,
-      "forks": 2132,
+      "stars": 18698,
+      "forks": 2129,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -4594,8 +4610,8 @@
         "springcloud",
         "vue3"
       ],
-      "stars": 48790,
-      "forks": 16222,
+      "stars": 48853,
+      "forks": 16210,
       "archived": false,
       "homepage": "https://jeecg.com",
       "license": "Apache-2.0",
@@ -4643,12 +4659,12 @@
         "snake-game",
         "svg-animations"
       ],
-      "stars": 6227,
-      "forks": 2310,
+      "stars": 6241,
+      "forks": 2309,
       "archived": false,
       "homepage": "https://platane.github.io/snk",
       "license": "",
-      "pushed_at": "2026-11-17T00:39:09Z",
+      "pushed_at": "2026-12-16T22:39:21Z",
       "starred_at": "2023-07-23T16:17:57Z"
     },
     {
@@ -4659,7 +4675,7 @@
       "description": "精益副业：程序员如何优雅地做副业",
       "language": "",
       "topics": [],
-      "stars": 12224,
+      "stars": 12230,
       "forks": 980,
       "archived": false,
       "homepage": "http://r.ftqq.com/lean-side-bussiness/index.html",
@@ -4679,8 +4695,8 @@
         "spring",
         "springboot"
       ],
-      "stars": 5107,
-      "forks": 1350,
+      "stars": 5110,
+      "forks": 1349,
       "archived": false,
       "homepage": "https://www.javastack.cn/spring/spring-boot/",
       "license": "Apache-2.0",
@@ -4695,12 +4711,12 @@
       "description": "A cute running cat animation on your windows taskbar.",
       "language": "C#",
       "topics": [],
-      "stars": 10385,
-      "forks": 851,
+      "stars": 10388,
+      "forks": 850,
       "archived": false,
       "homepage": "https://runcat-dev.github.io/RunCat365/",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14T16:21:12Z",
+      "pushed_at": "2026-12-20T13:28:35Z",
       "starred_at": "2023-07-10T14:14:40Z"
     },
     {
@@ -4719,12 +4735,12 @@
         "dnspod",
         "porkbun"
       ],
-      "stars": 17688,
-      "forks": 1905,
+      "stars": 17709,
+      "forks": 1907,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T08:41:56Z",
+      "pushed_at": "2026-12-21T08:41:51Z",
       "starred_at": "2023-07-09T09:46:50Z"
     },
     {
@@ -4752,8 +4768,8 @@
         "upscaling",
         "web"
       ],
-      "stars": 165439,
-      "forks": 30788,
+      "stars": 165431,
+      "forks": 30373,
       "archived": false,
       "homepage": "",
       "license": "AGPL-3.0",
@@ -4768,7 +4784,7 @@
       "description": "pagehelper-spring-boot",
       "language": "Java",
       "topics": [],
-      "stars": 1600,
+      "stars": 1599,
       "forks": 312,
       "archived": false,
       "homepage": "",
@@ -4804,12 +4820,12 @@
         "stable-diffusion-webui",
         "stable-diffusion-webui-plugin"
       ],
-      "stars": 4809,
+      "stars": 4811,
       "forks": 397,
       "archived": false,
       "homepage": "",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-07T23:29:35Z",
+      "pushed_at": "2026-12-14T22:28:46Z",
       "starred_at": "2023-07-08T07:52:49Z"
     },
     {
@@ -4829,8 +4845,8 @@
         "spring-cloud",
         "spring-cloud-alibaba"
       ],
-      "stars": 20104,
-      "forks": 6091,
+      "stars": 20101,
+      "forks": 6087,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -4901,7 +4917,7 @@
         "stable-diffusion"
       ],
       "stars": 6456,
-      "forks": 1746,
+      "forks": 1744,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -4935,8 +4951,8 @@
         "vercel",
         "webui"
       ],
-      "stars": 88975,
-      "forks": 58247,
+      "stars": 88983,
+      "forks": 58174,
       "archived": false,
       "homepage": "https://nextchat.club",
       "license": "MIT",
@@ -4951,12 +4967,12 @@
       "description": "An interactive git visualization and tutorial. Aspiring students of git can use this app to educate and challenge themselves towards mastery of git!",
       "language": "JavaScript",
       "topics": [],
-      "stars": 34326,
-      "forks": 6044,
+      "stars": 34343,
+      "forks": 6040,
       "archived": false,
       "homepage": "https://pcottle.github.io/learnGitBranching/",
       "license": "MIT",
-      "pushed_at": "2026-12-14T14:11:14Z",
+      "pushed_at": "2026-12-20T18:45:38Z",
       "starred_at": "2023-06-04T03:22:27Z"
     },
     {
@@ -4976,8 +4992,8 @@
         "kmp",
         "leetcode"
       ],
-      "stars": 136144,
-      "forks": 23463,
+      "stars": 136156,
+      "forks": 23452,
       "archived": false,
       "homepage": "https://labuladong.online/",
       "license": "",
@@ -5008,8 +5024,8 @@
       "description": "Java后端知识图谱🔥 帮助Java初学者成长",
       "language": "",
       "topics": [],
-      "stars": 18923,
-      "forks": 3752,
+      "stars": 18919,
+      "forks": 3750,
       "archived": false,
       "homepage": "",
       "license": "Apache-2.0",
@@ -5057,7 +5073,7 @@
         "vue-router",
         "vuex"
       ],
-      "stars": 4657,
+      "stars": 4650,
       "forks": 723,
       "archived": false,
       "homepage": "https://www.linhaojun.top",
@@ -5092,12 +5108,12 @@
         "software-architect-roadmap",
         "vue-roadmap"
       ],
-      "stars": 373827,
-      "forks": 45505,
+      "stars": 374208,
+      "forks": 45552,
       "archived": false,
       "homepage": "https://roadmap.sh",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-14T12:30:38Z",
+      "pushed_at": "2026-12-18T17:30:58Z",
       "starred_at": "2023-04-21T15:43:50Z"
     },
     {
@@ -5124,12 +5140,12 @@
         "react",
         "teachers"
       ],
-      "stars": 460256,
-      "forks": 47286,
+      "stars": 460434,
+      "forks": 46910,
       "archived": false,
       "homepage": "https://contribute.freecodecamp.org",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-14T16:43:20Z",
+      "pushed_at": "2026-12-21T05:55:05Z",
       "starred_at": "2023-04-21T09:03:28Z"
     },
     {
@@ -5142,8 +5158,8 @@
       "topics": [
         "java"
       ],
-      "stars": 3859,
-      "forks": 1517,
+      "stars": 3860,
+      "forks": 1515,
       "archived": false,
       "homepage": "https://helloworld521.github.io/Java/",
       "license": "",
@@ -5168,8 +5184,8 @@
         "style-guides",
         "styleguide"
       ],
-      "stars": 6213,
-      "forks": 333,
+      "stars": 6214,
+      "forks": 332,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -5184,8 +5200,8 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 188218,
-      "forks": 55611,
+      "stars": 188230,
+      "forks": 55583,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -5221,12 +5237,12 @@
         "self-hosted",
         "workflow-automation"
       ],
-      "stars": 188514,
-      "forks": 45788,
+      "stars": 188655,
+      "forks": 45769,
       "archived": false,
       "homepage": "https://agpt.co",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-14T17:25:07Z",
+      "pushed_at": "2026-12-21T08:23:58Z",
       "starred_at": "2023-04-18T04:51:22Z"
     },
     {
@@ -5237,8 +5253,8 @@
       "description": "27天成为Java大神",
       "language": "Java",
       "topics": [],
-      "stars": 14692,
-      "forks": 5126,
+      "stars": 14690,
+      "forks": 5123,
       "archived": false,
       "homepage": "",
       "license": "Artistic-2.0",
@@ -5262,7 +5278,7 @@
         "torrent-client"
       ],
       "stars": 2480,
-      "forks": 386,
+      "forks": 385,
       "archived": false,
       "homepage": "https://atomashpolskiy.github.io/bt/",
       "license": "Apache-2.0",
@@ -5277,7 +5293,7 @@
       "description": "Simple Dynamic Strings library for C",
       "language": "C",
       "topics": [],
-      "stars": 5611,
+      "stars": 5616,
       "forks": 510,
       "archived": false,
       "homepage": "",
@@ -5298,8 +5314,8 @@
         "hellogithub",
         "python"
       ],
-      "stars": 195191,
-      "forks": 13525,
+      "stars": 196787,
+      "forks": 13572,
       "archived": false,
       "homepage": "https://hellogithub.com",
       "license": "",
@@ -5320,8 +5336,8 @@
         "pointers",
         "torvalds"
       ],
-      "stars": 2308,
-      "forks": 135,
+      "stars": 2310,
+      "forks": 136,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -5336,12 +5352,12 @@
       "description": "简单描述工作内容，帮你生成完整周报",
       "language": "TypeScript",
       "topics": [],
-      "stars": 3226,
-      "forks": 473,
+      "stars": 3225,
+      "forks": 472,
       "archived": false,
       "homepage": "https://weeklyreport.avemaria.fun",
       "license": "",
-      "pushed_at": "2026-10-17T08:02:33Z",
+      "pushed_at": "2026-12-18T02:53:59Z",
       "starred_at": "2023-04-09T04:48:32Z"
     },
     {
@@ -5359,12 +5375,12 @@
         "new-yorker",
         "pdf"
       ],
-      "stars": 40484,
-      "forks": 3364,
+      "stars": 40616,
+      "forks": 3375,
       "archived": false,
       "homepage": "",
       "license": "",
-      "pushed_at": "2026-12-11T21:46:42Z",
+      "pushed_at": "2026-12-18T21:47:01Z",
       "starred_at": "2023-04-04T14:38:45Z"
     },
     {
@@ -5383,12 +5399,12 @@
         "firefox-extension",
         "safari-extension"
       ],
-      "stars": 10796,
-      "forks": 883,
+      "stars": 10801,
+      "forks": 884,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-14T14:51:20Z",
+      "pushed_at": "2026-12-21T01:21:56Z",
       "starred_at": "2023-04-01T03:32:47Z"
     },
     {
@@ -5411,12 +5427,12 @@
         "pentesting",
         "security"
       ],
-      "stars": 10665,
-      "forks": 1777,
+      "stars": 10715,
+      "forks": 1787,
       "archived": false,
       "homepage": "https://owasp.org/www-project-web-security-testing-guide/",
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-13T16:07:43Z",
+      "pushed_at": "2026-12-20T17:24:24Z",
       "starred_at": "2023-03-25T06:01:11Z"
     },
     {
@@ -5448,8 +5464,8 @@
         "tana",
         "vscode"
       ],
-      "stars": 2473,
-      "forks": 136,
+      "stars": 2475,
+      "forks": 137,
       "archived": false,
       "homepage": "https://oldwinter.top",
       "license": "MIT",
@@ -5464,8 +5480,8 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "topics": [],
-      "stars": 114722,
-      "forks": 13902,
+      "stars": 115231,
+      "forks": 13973,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -5483,8 +5499,8 @@
         "chatgpt",
         "chatgpt-plugins"
       ],
-      "stars": 21288,
-      "forks": 3567,
+      "stars": 21293,
+      "forks": 3569,
       "archived": true,
       "homepage": "",
       "license": "MIT",
@@ -5512,8 +5528,8 @@
         "scraper",
         "slack-bot"
       ],
-      "stars": 4390,
-      "forks": 426,
+      "stars": 4389,
+      "forks": 425,
       "archived": true,
       "homepage": "https://www.i365.tech/",
       "license": "MIT",
@@ -5544,8 +5560,8 @@
         "python",
         "python3"
       ],
-      "stars": 80686,
-      "forks": 14405,
+      "stars": 81066,
+      "forks": 14472,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -5567,9 +5583,9 @@
         "wechat-plugin",
         "weixin-plugin"
       ],
-      "stars": 22468,
-      "forks": 3516,
-      "archived": true,
+      "stars": 22465,
+      "forks": 3512,
+      "archived": false,
       "homepage": "",
       "license": "MIT",
       "pushed_at": "2025-02-13T21:53:57Z",
@@ -5599,8 +5615,8 @@
         "webview",
         "windows"
       ],
-      "stars": 54730,
-      "forks": 6154,
+      "stars": 54801,
+      "forks": 6158,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -5615,12 +5631,12 @@
       "description": "Make bilingual epub books Using AI translate",
       "language": "Python",
       "topics": [],
-      "stars": 9995,
-      "forks": 1303,
+      "stars": 10003,
+      "forks": 1306,
       "archived": false,
       "homepage": "",
       "license": "MIT",
-      "pushed_at": "2026-12-08T03:45:51Z",
+      "pushed_at": "2026-12-14T23:02:57Z",
       "starred_at": "2023-03-06T03:19:19Z"
     },
     {
@@ -5689,12 +5705,12 @@
         "course-project",
         "tsinghua-university"
       ],
-      "stars": 38176,
-      "forks": 7839,
+      "stars": 38188,
+      "forks": 7837,
       "archived": false,
       "homepage": "https://rekcarc-tsc-uht.readthedocs.io/",
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-11-15T17:41:28Z",
+      "pushed_at": "2026-12-16T18:27:39Z",
       "starred_at": "2022-11-22T07:57:54Z"
     },
     {
@@ -5730,12 +5746,12 @@
         "pi-hole",
         "surge"
       ],
-      "stars": 11043,
-      "forks": 797,
+      "stars": 11063,
+      "forks": 795,
       "archived": false,
       "homepage": "https://anti-ad.net",
       "license": "MIT",
-      "pushed_at": "2026-12-14T08:05:15Z",
+      "pushed_at": "2026-12-19T21:32:31Z",
       "starred_at": "2022-11-12T06:59:36Z"
     },
     {
@@ -5746,8 +5762,8 @@
       "description": "",
       "language": "C++",
       "topics": [],
-      "stars": 5978,
-      "forks": 1977,
+      "stars": 5977,
+      "forks": 1975,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -5776,7 +5792,7 @@
         "ml",
         "python"
       ],
-      "stars": 905,
+      "stars": 903,
       "forks": 178,
       "archived": false,
       "homepage": "https://gitee.com/cosen1024/awesome-cs-books",
@@ -5812,7 +5828,7 @@
         "leetcode-java"
       ],
       "stars": 2682,
-      "forks": 382,
+      "forks": 381,
       "archived": false,
       "homepage": "https://leetcode.wang",
       "license": "",
@@ -5830,7 +5846,7 @@
         "algorithm",
         "cpp11"
       ],
-      "stars": 1298,
+      "stars": 1302,
       "forks": 199,
       "archived": false,
       "homepage": "",
@@ -5851,8 +5867,8 @@
         "translation",
         "tutorial"
       ],
-      "stars": 22231,
-      "forks": 3306,
+      "stars": 22236,
+      "forks": 3305,
       "archived": false,
       "homepage": "https://teachyourselfcs.com/",
       "license": "CC-BY-SA-4.0",
@@ -5867,7 +5883,7 @@
       "description": "更新2008年版本的《上海交通大学生存手册》gitbook发布于https://survivesjtu.gitbook.io/survivesjtumanual/",
       "language": "CSS",
       "topics": [],
-      "stars": 6088,
+      "stars": 6102,
       "forks": 602,
       "archived": false,
       "homepage": "",
@@ -5883,7 +5899,7 @@
       "description": "https://survivesjtu.github.io/SJTU-Application/#/",
       "language": "JavaScript",
       "topics": [],
-      "stars": 2033,
+      "stars": 2038,
       "forks": 128,
       "archived": false,
       "homepage": "",
@@ -5900,7 +5916,7 @@
       "language": "",
       "topics": [],
       "stars": 270,
-      "forks": 12,
+      "forks": 11,
       "archived": false,
       "homepage": "",
       "license": "GPL-3.0",
@@ -5941,7 +5957,7 @@
         "security",
         "websecurity"
       ],
-      "stars": 1254,
+      "stars": 1258,
       "forks": 162,
       "archived": false,
       "homepage": "",
@@ -5958,7 +5974,7 @@
       "language": "C++",
       "topics": [],
       "stars": 5502,
-      "forks": 1468,
+      "forks": 1467,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -5973,8 +5989,8 @@
       "description": "一个收集C/C++新手学习的入门项目，整理收纳开发者开源的小项目、工具、框架、游戏等，视频，书籍，面试题/算法题，技术文章。",
       "language": "C++",
       "topics": [],
-      "stars": 8347,
-      "forks": 933,
+      "stars": 8350,
+      "forks": 931,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -6007,8 +6023,8 @@
         "study",
         "writeup"
       ],
-      "stars": 5744,
-      "forks": 1264,
+      "stars": 5747,
+      "forks": 1265,
       "archived": false,
       "homepage": "https://home.ffffffff0x.com/",
       "license": "",
@@ -6042,12 +6058,12 @@
         "vue",
         "weibo"
       ],
-      "stars": 27571,
+      "stars": 27580,
       "forks": 2337,
       "archived": false,
       "homepage": "https://picgo.app/",
       "license": "MIT",
-      "pushed_at": "2026-12-13T06:37:33Z",
+      "pushed_at": "2026-12-17T10:15:10Z",
       "starred_at": "2022-08-16T02:52:07Z"
     },
     {
@@ -6058,8 +6074,8 @@
       "description": "955 不加班的公司名单 - 工作 955，work–life balance (工作与生活的平衡)",
       "language": "",
       "topics": [],
-      "stars": 36462,
-      "forks": 1735,
+      "stars": 36454,
+      "forks": 1732,
       "archived": false,
       "homepage": "",
       "license": "",
@@ -6110,7 +6126,7 @@
         "security-tools",
         "toolkit"
       ],
-      "stars": 1300,
+      "stars": 1299,
       "forks": 192,
       "archived": false,
       "homepage": "https://github.com/guyoung/CaptfEncoder",
@@ -6138,12 +6154,12 @@
         "tun",
         "vpn"
       ],
-      "stars": 23392,
-      "forks": 2348,
+      "stars": 23429,
+      "forks": 2352,
       "archived": false,
       "homepage": "https://hysteria.network/",
       "license": "MIT",
-      "pushed_at": "2026-12-12T23:40:19Z",
+      "pushed_at": "2026-12-16T06:52:51Z",
       "starred_at": "2022-08-09T15:07:43Z"
     },
     {
@@ -6163,8 +6179,8 @@
         "offer",
         "programmers"
       ],
-      "stars": 10766,
-      "forks": 1523,
+      "stars": 10763,
+      "forks": 1520,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -6188,8 +6204,8 @@
         "python",
         "system-design"
       ],
-      "stars": 186691,
-      "forks": 50529,
+      "stars": 186726,
+      "forks": 50497,
       "archived": false,
       "homepage": "http://cyc2018.xyz",
       "license": "",
@@ -6221,7 +6237,7 @@
       "archived": false,
       "homepage": "https://itsvg.in",
       "license": "",
-      "pushed_at": "2026-12-14T11:34:39Z",
+      "pushed_at": "2026-12-21T03:07:36Z",
       "starred_at": "2022-08-08T15:48:38Z"
     },
     {
@@ -6252,8 +6268,8 @@
         "security-researchers",
         "sysops"
       ],
-      "stars": 265974,
-      "forks": 15108,
+      "stars": 267639,
+      "forks": 15173,
       "archived": false,
       "homepage": "",
       "license": "MIT",
@@ -6268,8 +6284,8 @@
       "description": "润学全球官方指定GITHUB，整理润学宗旨、纲领、理论和各类润之实例；解决为什么润，润去哪里，怎么润三大问题； 并成为新中国人的核心宗教，核心信念。",
       "language": "",
       "topics": [],
-      "stars": 32888,
-      "forks": 2579,
+      "stars": 32892,
+      "forks": 2578,
       "archived": false,
       "homepage": "",
       "license": "CC-BY-SA-4.0",

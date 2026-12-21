@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:27:05+00:00",
-  "fetched_at": "2026-12-14T17:27:05+00:00",
+  "generated_at": "2026-12-21T08:56:18+00:00",
+  "fetched_at": "2026-12-21T08:56:18+00:00",
   "categories": [
     {
       "name": "AI Agent",
@@ -29,6 +29,18 @@
   ],
   "repos": [
     {
+      "full_name": "Peoley199/HGhubX",
+      "url": "https://github.com/Peoley199/HGhubX",
+      "description": "YellowFruit third-party client",
+      "language": "",
+      "topics": [],
+      "stars": 312,
+      "archived": false,
+      "starred_at": "2026-12-19T02:36:15Z",
+      "pushed_at": "2026-11-12T12:43:39Z",
+      "category": "其他"
+    },
+    {
       "full_name": "JosssphZhou/poki",
       "url": "https://github.com/JosssphZhou/poki",
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
@@ -52,10 +64,10 @@
         "swift",
         "voice-assistant"
       ],
-      "stars": 2591,
+      "stars": 2876,
       "archived": false,
       "starred_at": "2026-12-05T14:59:18Z",
-      "pushed_at": "2026-12-14T13:52:06Z",
+      "pushed_at": "2026-12-21T05:41:14Z",
       "category": "AI Agent"
     },
     {
@@ -64,10 +76,10 @@
       "description": "Agent harness for learning difficult things.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 17938,
+      "stars": 18691,
       "archived": false,
       "starred_at": "2026-11-25T11:06:38Z",
-      "pushed_at": "2026-12-14T17:13:57Z",
+      "pushed_at": "2026-12-20T22:59:02Z",
       "category": "AI Agent"
     },
     {
@@ -76,10 +88,10 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "topics": [],
-      "stars": 36252,
+      "stars": 36860,
       "archived": false,
       "starred_at": "2026-11-08T17:05:00Z",
-      "pushed_at": "2026-12-14T17:23:49Z",
+      "pushed_at": "2026-12-21T08:54:47Z",
       "category": "AI Agent"
     },
     {
@@ -97,10 +109,10 @@
         "llm",
         "mobile-agent"
       ],
-      "stars": 11386,
+      "stars": 11890,
       "archived": false,
       "starred_at": "2026-10-30T16:32:09Z",
-      "pushed_at": "2026-12-14T13:50:07Z",
+      "pushed_at": "2026-12-20T18:25:16Z",
       "category": "AI Agent"
     },
     {
@@ -130,7 +142,7 @@
         "xunlei-netdisk",
         "yidong-netdisk"
       ],
-      "stars": 43451,
+      "stars": 43981,
       "archived": false,
       "starred_at": "2026-10-27T23:32:36Z",
       "pushed_at": "2026-12-10T10:01:44Z",
@@ -142,7 +154,7 @@
       "description": "Unlock full speed FP16 tensor core of NVIDIA Turing GPUs",
       "language": "C",
       "topics": [],
-      "stars": 388,
+      "stars": 394,
       "archived": false,
       "starred_at": "2026-10-26T14:39:39Z",
       "pushed_at": "2026-10-26T11:42:17Z",
@@ -154,7 +166,7 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "topics": [],
-      "stars": 23978,
+      "stars": 24444,
       "archived": false,
       "starred_at": "2026-10-25T04:31:15Z",
       "pushed_at": "2026-12-02T20:46:10Z",
@@ -174,10 +186,10 @@
         "self-hosted",
         "video-player"
       ],
-      "stars": 15988,
+      "stars": 16126,
       "archived": false,
       "starred_at": "2026-10-24T06:14:46Z",
-      "pushed_at": "2026-12-14T01:46:52Z",
+      "pushed_at": "2026-12-21T01:47:09Z",
       "category": "Full Stack 开发"
     },
     {
@@ -186,10 +198,10 @@
       "description": "",
       "language": "Go",
       "topics": [],
-      "stars": 2206,
+      "stars": 2241,
       "archived": false,
       "starred_at": "2026-10-22T07:57:55Z",
-      "pushed_at": "2026-12-14T17:01:53Z",
+      "pushed_at": "2026-12-21T08:00:50Z",
       "category": "其他"
     },
     {
@@ -240,10 +252,10 @@
         "touhou",
         "typescript"
       ],
-      "stars": 499275,
+      "stars": 506071,
       "archived": false,
       "starred_at": "2026-10-13T04:09:54Z",
-      "pushed_at": "2026-12-14T16:16:29Z",
+      "pushed_at": "2026-12-21T06:39:09Z",
       "category": "AI Agent"
     },
     {
@@ -252,7 +264,7 @@
       "description": "",
       "language": "Rust",
       "topics": [],
-      "stars": 3863,
+      "stars": 3878,
       "archived": false,
       "starred_at": "2026-10-12T03:58:44Z",
       "pushed_at": "2026-12-06T03:32:05Z",
@@ -281,10 +293,10 @@
         "sqlite",
         "version-control"
       ],
-      "stars": 3253,
+      "stars": 3345,
       "archived": false,
       "starred_at": "2026-10-11T13:38:45Z",
-      "pushed_at": "2026-12-14T15:26:19Z",
+      "pushed_at": "2026-12-21T08:11:48Z",
       "category": "AI Agent"
     },
     {
@@ -301,10 +313,10 @@
         "tech",
         "whiteboard"
       ],
-      "stars": 54140,
+      "stars": 54466,
       "archived": false,
       "starred_at": "2026-10-08T13:57:30Z",
-      "pushed_at": "2026-11-30T15:57:12Z",
+      "pushed_at": "2026-12-19T04:14:39Z",
       "category": "学习资源"
     },
     {
@@ -313,7 +325,7 @@
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 681,
+      "stars": 680,
       "archived": false,
       "starred_at": "2026-10-08T07:41:57Z",
       "pushed_at": "2026-10-23T09:49:19Z",
@@ -325,10 +337,10 @@
       "description": "",
       "language": "Lean",
       "topics": [],
-      "stars": 20481,
+      "stars": 21856,
       "archived": false,
       "starred_at": "2026-10-07T14:17:23Z",
-      "pushed_at": "2026-12-12T17:28:33Z",
+      "pushed_at": "2026-12-20T01:19:38Z",
       "category": "其他"
     },
     {
@@ -358,16 +370,16 @@
         "weightlifting",
         "workout-tracker"
       ],
-      "stars": 26636,
+      "stars": 27184,
       "archived": false,
       "starred_at": "2026-10-06T16:00:19Z",
-      "pushed_at": "2026-12-13T21:54:22Z",
+      "pushed_at": "2026-12-20T16:48:22Z",
       "category": "AI Agent"
     },
     {
       "full_name": "e2e-inc/e2e",
       "url": "https://github.com/e2e-inc/e2e",
-      "description": "Next generation e2e testing framework for web and mobile apps.",
+      "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
       "language": "TypeScript",
       "topics": [
         "agentic-testing",
@@ -387,10 +399,10 @@
         "ui-testing",
         "web"
       ],
-      "stars": 15103,
+      "stars": 15258,
       "archived": false,
       "starred_at": "2026-10-06T08:33:51Z",
-      "pushed_at": "2026-12-14T17:25:18Z",
+      "pushed_at": "2026-12-21T08:49:43Z",
       "category": "AI Agent"
     },
     {
@@ -399,7 +411,7 @@
       "description": "An image-to-world skillset for Claude.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 13104,
+      "stars": 13130,
       "archived": false,
       "starred_at": "2026-10-05T19:08:29Z",
       "pushed_at": "2026-05-15T01:36:10Z",
@@ -432,10 +444,10 @@
         "self-improving",
         "super-agent"
       ],
-      "stars": 6496,
+      "stars": 6474,
       "archived": false,
       "starred_at": "2026-10-05T18:08:35Z",
-      "pushed_at": "2026-12-14T15:37:08Z",
+      "pushed_at": "2026-12-21T08:28:58Z",
       "category": "AI Agent"
     },
     {
@@ -444,7 +456,7 @@
       "description": "Play Skyrim as a Minecraft player: Minecraft physics, inventory, blocks and combat inside Skyrim's world (SKSE plugin + Fabric mod).",
       "language": "C++",
       "topics": [],
-      "stars": 1294,
+      "stars": 1297,
       "archived": false,
       "starred_at": "2026-10-05T04:21:05Z",
       "pushed_at": "2026-10-01T01:37:21Z",
@@ -465,7 +477,7 @@
         "translation",
         "vibe-coding"
       ],
-      "stars": 6574,
+      "stars": 6787,
       "archived": false,
       "starred_at": "2026-10-04T19:04:19Z",
       "pushed_at": "2026-12-08T13:41:40Z",
@@ -484,7 +496,7 @@
         "svg",
         "typescript"
       ],
-      "stars": 4929,
+      "stars": 5182,
       "archived": false,
       "starred_at": "2026-10-04T17:26:12Z",
       "pushed_at": "2026-11-13T20:50:40Z",
@@ -516,7 +528,7 @@
         "termux-hacks",
         "termux-tool"
       ],
-      "stars": 21153,
+      "stars": 21193,
       "archived": true,
       "starred_at": "2026-10-04T16:54:58Z",
       "pushed_at": "2024-01-11T15:36:46Z",
@@ -531,10 +543,10 @@
         "3d",
         "gaussian-splatting"
       ],
-      "stars": 2882,
+      "stars": 2935,
       "archived": false,
       "starred_at": "2026-10-03T13:25:20Z",
-      "pushed_at": "2026-12-09T23:35:31Z",
+      "pushed_at": "2026-12-16T13:49:16Z",
       "category": "其他"
     },
     {
@@ -543,7 +555,7 @@
       "description": "An autoregressive character-level language model for making more things",
       "language": "Python",
       "topics": [],
-      "stars": 4646,
+      "stars": 4661,
       "archived": false,
       "starred_at": "2026-10-03T08:41:16Z",
       "pushed_at": "2024-06-04T19:32:27Z",
@@ -560,10 +572,10 @@
         "mcp-server",
         "python"
       ],
-      "stars": 25150,
+      "stars": 25210,
       "archived": false,
       "starred_at": "2026-10-03T07:05:15Z",
-      "pushed_at": "2026-12-14T17:23:53Z",
+      "pushed_at": "2026-12-21T07:14:46Z",
       "category": "AI Agent"
     },
     {
@@ -572,10 +584,10 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "topics": [],
-      "stars": 63316,
+      "stars": 67050,
       "archived": false,
       "starred_at": "2026-10-03T06:59:19Z",
-      "pushed_at": "2026-12-14T10:37:42Z",
+      "pushed_at": "2026-12-20T23:42:34Z",
       "category": "LLM & 大模型"
     },
     {
@@ -600,10 +612,10 @@
         "macos",
         "windows"
       ],
-      "stars": 48694,
+      "stars": 50895,
       "archived": false,
       "starred_at": "2026-09-29T10:40:24Z",
-      "pushed_at": "2026-12-14T17:20:17Z",
+      "pushed_at": "2026-12-21T08:51:18Z",
       "category": "AI Agent"
     },
     {
@@ -627,10 +639,10 @@
         "tailwindcss",
         "ui"
       ],
-      "stars": 2455,
+      "stars": 2460,
       "archived": false,
       "starred_at": "2026-09-29T10:15:57Z",
-      "pushed_at": "2026-12-14T14:46:13Z",
+      "pushed_at": "2026-12-21T06:59:41Z",
       "category": "Full Stack 开发"
     },
     {
@@ -645,10 +657,10 @@
         "shadcn-admin",
         "shadcn-ui"
       ],
-      "stars": 17328,
+      "stars": 17408,
       "archived": false,
       "starred_at": "2026-09-27T05:10:40Z",
-      "pushed_at": "2026-12-04T01:45:55Z",
+      "pushed_at": "2026-12-17T04:58:08Z",
       "category": "其他"
     },
     {
@@ -657,7 +669,7 @@
       "description": "ComfyUI MiniMax H3 Director workflow",
       "language": "",
       "topics": [],
-      "stars": 1668,
+      "stars": 1675,
       "archived": false,
       "starred_at": "2026-09-26T14:26:57Z",
       "pushed_at": "2026-08-04T10:45:16Z",
@@ -669,10 +681,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 347039,
+      "stars": 354144,
       "archived": false,
       "starred_at": "2026-09-26T12:28:12Z",
-      "pushed_at": "2026-12-14T16:37:47Z",
+      "pushed_at": "2026-12-19T13:36:11Z",
       "category": "AI Agent"
     },
     {
@@ -688,10 +700,10 @@
         "motion",
         "product"
       ],
-      "stars": 5472,
+      "stars": 5524,
       "archived": false,
       "starred_at": "2026-09-26T12:15:11Z",
-      "pushed_at": "2026-12-11T09:33:14Z",
+      "pushed_at": "2026-12-15T16:24:09Z",
       "category": "其他"
     },
     {
@@ -707,10 +719,10 @@
         "harness",
         "repository-level-context"
       ],
-      "stars": 59416,
+      "stars": 59734,
       "archived": false,
       "starred_at": "2026-09-25T05:36:21Z",
-      "pushed_at": "2026-12-14T16:24:34Z",
+      "pushed_at": "2026-12-21T08:37:55Z",
       "category": "AI Agent"
     },
     {
@@ -733,10 +745,10 @@
         "resources",
         "software"
       ],
-      "stars": 504803,
+      "stars": 505736,
       "archived": false,
       "starred_at": "2026-09-24T16:59:23Z",
-      "pushed_at": "2026-12-13T19:53:29Z",
+      "pushed_at": "2026-12-20T21:01:36Z",
       "category": "Full Stack 开发"
     },
     {
@@ -751,10 +763,10 @@
         "design",
         "slop"
       ],
-      "stars": 126472,
+      "stars": 129018,
       "archived": false,
       "starred_at": "2026-09-24T15:19:47Z",
-      "pushed_at": "2026-12-14T17:25:59Z",
+      "pushed_at": "2026-12-21T08:25:13Z",
       "category": "AI Agent"
     },
     {
@@ -763,22 +775,22 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "topics": [],
-      "stars": 14135,
+      "stars": 14360,
       "archived": false,
       "starred_at": "2026-09-23T09:09:07Z",
-      "pushed_at": "2026-12-12T16:30:24Z",
+      "pushed_at": "2026-12-19T15:30:32Z",
       "category": "AI Agent"
     },
     {
       "full_name": "openai/codex",
       "url": "https://github.com/openai/codex",
-      "description": "Lightweight coding agent that runs in your terminal",
+      "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "topics": [],
-      "stars": 138465,
+      "stars": 139438,
       "archived": false,
       "starred_at": "2026-09-22T18:45:39Z",
-      "pushed_at": "2026-12-14T17:12:49Z",
+      "pushed_at": "2026-12-21T06:43:39Z",
       "category": "AI Agent"
     },
     {
@@ -797,10 +809,10 @@
         "llm",
         "openai"
       ],
-      "stars": 95544,
+      "stars": 95979,
       "archived": false,
       "starred_at": "2026-09-22T15:14:47Z",
-      "pushed_at": "2026-12-14T16:53:22Z",
+      "pushed_at": "2026-12-21T03:38:05Z",
       "category": "AI Agent"
     },
     {
@@ -809,7 +821,7 @@
       "description": "GGUF Quantization support for native ComfyUI models",
       "language": "Python",
       "topics": [],
-      "stars": 4339,
+      "stars": 4360,
       "archived": false,
       "starred_at": "2026-09-22T13:52:55Z",
       "pushed_at": "2026-01-12T13:02:18Z",
@@ -835,10 +847,10 @@
         "typed-decisions",
         "zero-shot"
       ],
-      "stars": 36351,
+      "stars": 36454,
       "archived": false,
       "starred_at": "2026-09-22T09:52:06Z",
-      "pushed_at": "2026-12-12T16:22:09Z",
+      "pushed_at": "2026-12-19T19:25:01Z",
       "category": "LLM & 大模型"
     },
     {
@@ -847,10 +859,10 @@
       "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
       "language": "HTML",
       "topics": [],
-      "stars": 79239,
+      "stars": 79784,
       "archived": false,
       "starred_at": "2026-09-20T14:18:23Z",
-      "pushed_at": "2026-12-09T02:16:22Z",
+      "pushed_at": "2026-12-21T02:29:25Z",
       "category": "学习资源"
     },
     {
@@ -875,10 +887,10 @@
         "tui",
         "typescript"
       ],
-      "stars": 41138,
+      "stars": 41613,
       "archived": false,
       "starred_at": "2026-09-20T08:23:44Z",
-      "pushed_at": "2026-12-14T17:10:09Z",
+      "pushed_at": "2026-12-21T07:20:43Z",
       "category": "AI Agent"
     },
     {
@@ -887,10 +899,10 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 127126,
+      "stars": 127958,
       "archived": false,
       "starred_at": "2026-09-19T15:31:36Z",
-      "pushed_at": "2026-12-14T17:15:33Z",
+      "pushed_at": "2026-12-21T08:40:46Z",
       "category": "AI Agent"
     },
     {
@@ -899,10 +911,10 @@
       "description": "Pi extension for async subagent delegation with truncation, artifacts, and session sharing",
       "language": "TypeScript",
       "topics": [],
-      "stars": 4355,
+      "stars": 4384,
       "archived": false,
       "starred_at": "2026-09-18T15:17:35Z",
-      "pushed_at": "2026-12-12T04:49:10Z",
+      "pushed_at": "2026-12-21T02:15:27Z",
       "category": "工具脚本"
     },
     {
@@ -911,7 +923,7 @@
       "description": "Interactive subagents for pi — spawn, orchestrate, and manage sub-agent sessions in cmux terminals",
       "language": "TypeScript",
       "topics": [],
-      "stars": 739,
+      "stars": 740,
       "archived": false,
       "starred_at": "2026-09-18T14:54:21Z",
       "pushed_at": "2026-05-12T22:21:08Z",
@@ -923,7 +935,7 @@
       "description": "My personal pi config.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1293,
+      "stars": 1301,
       "archived": false,
       "starred_at": "2026-09-18T13:08:33Z",
       "pushed_at": "2026-08-25T00:13:22Z",
@@ -951,10 +963,10 @@
         "pidesktop",
         "session-management"
       ],
-      "stars": 1281,
+      "stars": 1291,
       "archived": false,
       "starred_at": "2026-09-18T13:08:12Z",
-      "pushed_at": "2026-12-14T17:12:47Z",
+      "pushed_at": "2026-12-21T08:49:54Z",
       "category": "AI Agent"
     },
     {
@@ -963,7 +975,7 @@
       "description": "Fastest and cheapest web agent",
       "language": "Python",
       "topics": [],
-      "stars": 25059,
+      "stars": 25111,
       "archived": false,
       "starred_at": "2026-09-18T09:50:08Z",
       "pushed_at": "2026-11-30T08:38:53Z",
@@ -986,10 +998,10 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 213018,
+      "stars": 217429,
       "archived": false,
       "starred_at": "2026-09-17T15:00:50Z",
-      "pushed_at": "2026-12-14T17:23:51Z",
+      "pushed_at": "2026-12-14T17:44:57Z",
       "category": "AI Agent"
     },
     {
@@ -1019,10 +1031,10 @@
         "typescript",
         "vector-search"
       ],
-      "stars": 84310,
+      "stars": 84846,
       "archived": false,
       "starred_at": "2026-09-17T14:59:47Z",
-      "pushed_at": "2026-12-14T07:22:47Z",
+      "pushed_at": "2026-12-21T07:33:47Z",
       "category": "AI Agent"
     },
     {
@@ -1039,10 +1051,10 @@
         "tailwindcss",
         "typescript"
       ],
-      "stars": 24205,
+      "stars": 24389,
       "archived": false,
       "starred_at": "2026-09-17T08:17:36Z",
-      "pushed_at": "2026-12-14T15:22:04Z",
+      "pushed_at": "2026-12-20T23:46:28Z",
       "category": "Full Stack 开发"
     },
     {
@@ -1084,10 +1096,10 @@
         "system-design",
         "visualization"
       ],
-      "stars": 110168,
+      "stars": 112841,
       "archived": false,
       "starred_at": "2026-09-13T21:00:43Z",
-      "pushed_at": "2026-12-14T13:57:55Z",
+      "pushed_at": "2026-12-21T05:20:11Z",
       "category": "AI Agent"
     },
     {
@@ -1108,10 +1120,10 @@
         "dshdesktop",
         "harness"
       ],
-      "stars": 20779,
+      "stars": 20926,
       "archived": false,
       "starred_at": "2026-09-12T05:24:09Z",
-      "pushed_at": "2026-12-14T12:29:26Z",
+      "pushed_at": "2026-12-21T08:36:37Z",
       "category": "AI Agent"
     },
     {
@@ -1120,10 +1132,10 @@
       "description": "A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback support. 抖音批量下载工具，支持视频、图集、合集、音乐(原声)。",
       "language": "Python",
       "topics": [],
-      "stars": 12863,
+      "stars": 12909,
       "archived": false,
       "starred_at": "2026-09-11T17:19:27Z",
-      "pushed_at": "2026-12-10T05:04:27Z",
+      "pushed_at": "2026-12-19T07:46:13Z",
       "category": "工具脚本"
     },
     {
@@ -1137,10 +1149,10 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 294968,
+      "stars": 298120,
       "archived": false,
       "starred_at": "2026-09-10T12:22:18Z",
-      "pushed_at": "2026-12-14T08:37:38Z",
+      "pushed_at": "2026-12-17T11:51:47Z",
       "category": "AI Agent"
     },
     {
@@ -1170,10 +1182,10 @@
         "personal-ai",
         "tui"
       ],
-      "stars": 2389,
+      "stars": 2414,
       "archived": false,
       "starred_at": "2026-09-09T18:08:53Z",
-      "pushed_at": "2026-12-14T11:02:33Z",
+      "pushed_at": "2026-12-21T07:06:34Z",
       "category": "AI Agent"
     },
     {
@@ -1205,10 +1217,10 @@
         "skills",
         "workflow-automation"
       ],
-      "stars": 36672,
+      "stars": 36802,
       "archived": false,
       "starred_at": "2026-09-08T14:59:47Z",
-      "pushed_at": "2026-12-14T10:29:22Z",
+      "pushed_at": "2026-12-17T00:26:42Z",
       "category": "AI Agent"
     },
     {
@@ -1237,10 +1249,10 @@
         "resume",
         "zhipin"
       ],
-      "stars": 2363,
+      "stars": 2390,
       "archived": false,
       "starred_at": "2026-09-06T14:08:53Z",
-      "pushed_at": "2026-12-14T05:41:39Z",
+      "pushed_at": "2026-12-21T08:47:47Z",
       "category": "AI Agent"
     },
     {
@@ -1249,7 +1261,7 @@
       "description": "A multi-agent system that keeps running for ~100 hours and solve a very complicated coding or math problem that can be verified",
       "language": "",
       "topics": [],
-      "stars": 1778,
+      "stars": 1779,
       "archived": false,
       "starred_at": "2026-09-05T16:12:02Z",
       "pushed_at": "2026-03-18T14:05:38Z",
@@ -1267,7 +1279,7 @@
         "latex",
         "resume"
       ],
-      "stars": 8853,
+      "stars": 8866,
       "archived": false,
       "starred_at": "2026-09-05T13:33:02Z",
       "pushed_at": "2026-10-19T06:52:16Z",
@@ -1326,7 +1338,7 @@
       "stars": 6400,
       "archived": false,
       "starred_at": "2026-06-06T16:39:01Z",
-      "pushed_at": "2026-12-13T12:32:15Z",
+      "pushed_at": "2026-12-20T20:42:16Z",
       "category": "AI Agent"
     },
     {
@@ -1347,7 +1359,7 @@
         "swiss-design",
         "web-ppt"
       ],
-      "stars": 31319,
+      "stars": 31570,
       "archived": false,
       "starred_at": "2026-05-12T10:45:38Z",
       "pushed_at": "2026-10-30T12:45:28Z",
@@ -1380,10 +1392,10 @@
         "opencode",
         "skills"
       ],
-      "stars": 58798,
+      "stars": 59478,
       "archived": false,
       "starred_at": "2026-04-14T17:36:39Z",
-      "pushed_at": "2026-12-14T16:22:59Z",
+      "pushed_at": "2026-12-14T17:54:00Z",
       "category": "AI Agent"
     },
     {
@@ -1404,7 +1416,7 @@
       "description": "Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.    ",
       "language": "HTML",
       "topics": [],
-      "stars": 7745,
+      "stars": 7781,
       "archived": false,
       "starred_at": "2026-04-14T12:13:17Z",
       "pushed_at": "2026-05-13T23:04:17Z",
@@ -1437,10 +1449,10 @@
         "sqlite",
         "supermemory"
       ],
-      "stars": 122896,
+      "stars": 123647,
       "archived": false,
       "starred_at": "2026-04-13T15:35:24Z",
-      "pushed_at": "2026-12-14T17:23:43Z",
+      "pushed_at": "2026-12-21T08:45:57Z",
       "category": "AI Agent"
     },
     {
@@ -1463,10 +1475,10 @@
         "nous-research",
         "openai"
       ],
-      "stars": 272130,
+      "stars": 275020,
       "archived": false,
       "starred_at": "2026-04-07T13:21:36Z",
-      "pushed_at": "2026-12-14T17:22:14Z",
+      "pushed_at": "2026-12-21T08:53:30Z",
       "category": "AI Agent"
     },
     {
@@ -1492,10 +1504,10 @@
         "playwright",
         "web-automation"
       ],
-      "stars": 33446,
+      "stars": 33678,
       "archived": false,
       "starred_at": "2026-04-04T19:03:20Z",
-      "pushed_at": "2026-12-14T01:22:58Z",
+      "pushed_at": "2026-12-21T08:02:13Z",
       "category": "AI Agent"
     },
     {
@@ -1510,10 +1522,10 @@
         "cursor",
         "subscription"
       ],
-      "stars": 4702,
+      "stars": 4740,
       "archived": false,
       "starred_at": "2026-04-02T20:38:43Z",
-      "pushed_at": "2026-12-12T08:45:08Z",
+      "pushed_at": "2026-12-20T04:15:15Z",
       "category": "AI Agent"
     },
     {
@@ -1522,10 +1534,10 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "topics": [],
-      "stars": 194492,
+      "stars": 194229,
       "archived": false,
       "starred_at": "2026-03-31T13:38:33Z",
-      "pushed_at": "2026-12-14T17:07:40Z",
+      "pushed_at": "2026-12-21T08:22:44Z",
       "category": "AI Agent"
     },
     {
@@ -1540,10 +1552,10 @@
         "code-review",
         "codex"
       ],
-      "stars": 144005,
+      "stars": 145192,
       "archived": false,
       "starred_at": "2026-03-20T18:39:57Z",
-      "pushed_at": "2026-12-14T17:26:17Z",
+      "pushed_at": "2026-12-21T08:54:42Z",
       "category": "AI Agent"
     },
     {
@@ -1560,7 +1572,7 @@
         "stealth",
         "web-scraping"
       ],
-      "stars": 10652,
+      "stars": 10664,
       "archived": false,
       "starred_at": "2026-03-11T16:22:28Z",
       "pushed_at": "2026-12-13T01:00:24Z",
@@ -1584,7 +1596,7 @@
       "description": "This guide is designed for OpenClaw itself (Agent-facing), not as a traditional human-only hardening checklist.",
       "language": "Shell",
       "topics": [],
-      "stars": 2826,
+      "stars": 2824,
       "archived": false,
       "starred_at": "2026-03-05T06:14:29Z",
       "pushed_at": "2026-04-06T05:58:43Z",
@@ -1610,10 +1622,10 @@
         "palantir",
         "situation"
       ],
-      "stars": 94706,
+      "stars": 95899,
       "archived": false,
       "starred_at": "2026-03-05T03:41:47Z",
-      "pushed_at": "2026-12-14T17:11:58Z",
+      "pushed_at": "2026-12-21T07:17:13Z",
       "category": "AI Agent"
     },
     {
@@ -1643,10 +1655,10 @@
         "webscraping",
         "xpath"
       ],
-      "stars": 109416,
+      "stars": 110124,
       "archived": false,
       "starred_at": "2026-03-05T03:36:13Z",
-      "pushed_at": "2026-12-13T18:50:10Z",
+      "pushed_at": "2026-12-19T17:37:16Z",
       "category": "AI Agent"
     },
     {
@@ -1656,30 +1668,30 @@
       "language": "Python",
       "topics": [
         "agent-skills",
+        "ai-agents",
         "artificial-intelligence",
         "automation",
-        "bot",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
         "codex",
-        "command-line",
-        "data-science",
-        "dsh",
-        "dsh-plugin",
-        "golang",
+        "cursor",
         "instagram",
         "llms",
-        "nlp",
+        "mcp-server",
+        "openclaw",
         "osint",
         "python3",
         "reddit",
-        "terminal",
         "tiktok",
         "twitter",
         "youtube"
       ],
-      "stars": 84386,
+      "stars": 86300,
       "archived": false,
       "starred_at": "2026-03-05T02:45:48Z",
-      "pushed_at": "2026-12-14T16:04:10Z",
+      "pushed_at": "2026-12-21T06:34:52Z",
       "category": "AI Agent"
     },
     {
@@ -1713,7 +1725,7 @@
         "openclaw",
         "openclaw-skills"
       ],
-      "stars": 54247,
+      "stars": 54371,
       "archived": false,
       "starred_at": "2026-03-01T06:18:46Z",
       "pushed_at": "2026-12-13T04:05:48Z",
@@ -1733,10 +1745,10 @@
         "own-your-data",
         "personal"
       ],
-      "stars": 396162,
+      "stars": 396552,
       "archived": false,
       "starred_at": "2026-02-27T04:07:54Z",
-      "pushed_at": "2026-12-14T17:26:43Z",
+      "pushed_at": "2026-12-21T08:55:57Z",
       "category": "其他"
     },
     {
@@ -1754,10 +1766,10 @@
         "mcp-server",
         "puppeteer"
       ],
-      "stars": 63624,
+      "stars": 64030,
       "archived": false,
       "starred_at": "2025-11-20T14:34:02Z",
-      "pushed_at": "2026-12-14T10:00:19Z",
+      "pushed_at": "2026-12-21T08:26:00Z",
       "category": "AI Agent"
     },
     {
@@ -1771,10 +1783,10 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "stars": 66400,
+      "stars": 66762,
       "archived": false,
       "starred_at": "2025-11-20T14:34:00Z",
-      "pushed_at": "2026-12-14T17:12:51Z",
+      "pushed_at": "2026-12-21T08:41:56Z",
       "category": "AI Agent"
     },
     {
@@ -1789,10 +1801,10 @@
         "svg-generator",
         "svg-mcp"
       ],
-      "stars": 108,
+      "stars": 107,
       "archived": false,
       "starred_at": "2025-11-20T14:31:33Z",
-      "pushed_at": "2026-12-12T19:57:17Z",
+      "pushed_at": "2026-12-19T20:34:03Z",
       "category": "工具脚本"
     },
     {
@@ -1817,7 +1829,7 @@
         "gpt",
         "vibe-coding"
       ],
-      "stars": 3626,
+      "stars": 3628,
       "archived": false,
       "starred_at": "2025-10-07T02:59:20Z",
       "pushed_at": "2026-01-12T01:20:07Z",
@@ -1829,7 +1841,7 @@
       "description": "一个批量添加相机机型和拍摄参数的工具，后续「可能」添加其他功能。",
       "language": "Python",
       "topics": [],
-      "stars": 1870,
+      "stars": 1871,
       "archived": false,
       "starred_at": "2025-06-12T16:28:47Z",
       "pushed_at": "2026-01-17T07:07:04Z",
@@ -1853,7 +1865,7 @@
         "kotlin-multiplatform",
         "webassembly"
       ],
-      "stars": 46387,
+      "stars": 46668,
       "archived": false,
       "starred_at": "2025-06-09T01:55:57Z",
       "pushed_at": "2026-11-13T07:36:02Z",
@@ -1871,7 +1883,7 @@
         "llm",
         "rag"
       ],
-      "stars": 15183,
+      "stars": 15189,
       "archived": false,
       "starred_at": "2025-06-06T04:22:55Z",
       "pushed_at": "2026-05-01T15:03:32Z",
@@ -1883,7 +1895,7 @@
       "description": "macOS Adobe apps download & installer",
       "language": "Swift",
       "topics": [],
-      "stars": 3745,
+      "stars": 3762,
       "archived": false,
       "starred_at": "2025-05-14T08:54:03Z",
       "pushed_at": "2026-10-16T08:37:11Z",
@@ -1892,7 +1904,7 @@
     {
       "full_name": "xming521/WeClone",
       "url": "https://github.com/xming521/WeClone",
-      "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
+      "description": "🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。",
       "language": "Python",
       "topics": [
         "agent",
@@ -1905,10 +1917,10 @@
         "personal-ai",
         "telegram"
       ],
-      "stars": 18480,
+      "stars": 18491,
       "archived": false,
       "starred_at": "2025-05-11T16:27:36Z",
-      "pushed_at": "2026-12-11T15:21:42Z",
+      "pushed_at": "2026-12-20T11:07:41Z",
       "category": "AI Agent"
     },
     {
@@ -1925,7 +1937,7 @@
         "openai",
         "pdf"
       ],
-      "stars": 201846,
+      "stars": 203209,
       "archived": false,
       "starred_at": "2025-04-20T03:11:41Z",
       "pushed_at": "2026-12-14T08:12:46Z",
@@ -1954,10 +1966,10 @@
         "tensorflow-lite",
         "visualizer"
       ],
-      "stars": 33792,
+      "stars": 33806,
       "archived": false,
       "starred_at": "2025-04-09T07:50:26Z",
-      "pushed_at": "2026-12-12T16:15:29Z",
+      "pushed_at": "2026-12-20T23:03:44Z",
       "category": "LLM & 大模型"
     },
     {
@@ -1966,7 +1978,7 @@
       "description": "中文文本分类，TextCNN，TextRNN，FastText，TextRCNN，BiLSTM_Attention，DPCNN，Transformer，基于pytorch，开箱即用。",
       "language": "Python",
       "topics": [],
-      "stars": 5732,
+      "stars": 5733,
       "archived": false,
       "starred_at": "2025-04-08T07:26:44Z",
       "pushed_at": "2020-09-23T11:28:21Z",
@@ -2033,10 +2045,10 @@
         "windows",
         "windows-sandbox"
       ],
-      "stars": 35745,
+      "stars": 36632,
       "archived": false,
       "starred_at": "2025-03-31T07:14:22Z",
-      "pushed_at": "2026-12-14T17:17:57Z",
+      "pushed_at": "2026-12-21T08:53:32Z",
       "category": "AI Agent"
     },
     {
@@ -2074,7 +2086,7 @@
       "description": "R18 Resource Search & Management Tool",
       "language": "Vue",
       "topics": [],
-      "stars": 2750,
+      "stars": 2755,
       "archived": false,
       "starred_at": "2025-03-13T12:52:25Z",
       "pushed_at": "2026-04-18T06:02:34Z",
@@ -2138,7 +2150,7 @@
         "retrieval-augmented-generation",
         "webui"
       ],
-      "stars": 9206,
+      "stars": 9216,
       "archived": false,
       "starred_at": "2025-02-27T15:39:26Z",
       "pushed_at": "2026-12-12T10:35:42Z",
@@ -2170,16 +2182,16 @@
         "spot-instances",
         "tpu"
       ],
-      "stars": 10970,
+      "stars": 10997,
       "archived": false,
       "starred_at": "2025-02-27T15:37:55Z",
-      "pushed_at": "2026-12-14T13:57:21Z",
+      "pushed_at": "2026-12-21T08:39:01Z",
       "category": "LLM & 大模型"
     },
     {
       "full_name": "hankcs/HanLP",
       "url": "https://github.com/hankcs/HanLP",
-      "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+      "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
       "language": "Python",
       "topics": [
         "dependency-parser",
@@ -2194,7 +2206,7 @@
       "stars": 36555,
       "archived": false,
       "starred_at": "2025-02-26T13:53:32Z",
-      "pushed_at": "2026-12-12T05:04:30Z",
+      "pushed_at": "2026-12-21T08:04:36Z",
       "category": "LLM & 大模型"
     },
     {
@@ -2215,7 +2227,7 @@
       "description": "auto sign cursor",
       "language": "Python",
       "topics": [],
-      "stars": 9684,
+      "stars": 9675,
       "archived": true,
       "starred_at": "2025-02-25T03:22:31Z",
       "pushed_at": "2026-10-26T10:07:19Z",
@@ -2286,7 +2298,7 @@
       "stars": 247,
       "archived": false,
       "starred_at": "2025-02-22T04:18:39Z",
-      "pushed_at": "2026-12-14T00:09:41Z",
+      "pushed_at": "2026-12-21T00:07:21Z",
       "category": "其他"
     },
     {
@@ -2327,10 +2339,10 @@
         "transformer",
         "vlm"
       ],
-      "stars": 169812,
+      "stars": 170079,
       "archived": false,
       "starred_at": "2025-02-19T10:03:47Z",
-      "pushed_at": "2026-12-14T17:12:25Z",
+      "pushed_at": "2026-12-21T01:06:30Z",
       "category": "LLM & 大模型"
     },
     {
@@ -2339,7 +2351,7 @@
       "description": "复现大模型相关算法及一些学习记录",
       "language": "Python",
       "topics": [],
-      "stars": 3572,
+      "stars": 3571,
       "archived": false,
       "starred_at": "2025-02-09T03:55:19Z",
       "pushed_at": "2026-07-02T16:44:56Z",
@@ -2357,7 +2369,7 @@
         "llm-interview",
         "llm-interview-code"
       ],
-      "stars": 623,
+      "stars": 622,
       "archived": false,
       "starred_at": "2025-01-30T07:58:05Z",
       "pushed_at": "2026-05-04T12:09:44Z",
@@ -2377,7 +2389,7 @@
         "oreilly",
         "oreilly-books"
       ],
-      "stars": 30669,
+      "stars": 30707,
       "archived": false,
       "starred_at": "2025-01-30T06:57:58Z",
       "pushed_at": "2026-04-24T10:20:08Z",
@@ -2394,7 +2406,7 @@
         "hans-on-llms",
         "llms"
       ],
-      "stars": 3059,
+      "stars": 3066,
       "archived": false,
       "starred_at": "2025-01-30T06:57:48Z",
       "pushed_at": "2026-12-08T15:23:20Z",
@@ -2406,7 +2418,7 @@
       "description": "",
       "language": "",
       "topics": [],
-      "stars": 92089,
+      "stars": 92106,
       "archived": false,
       "starred_at": "2025-01-27T08:51:07Z",
       "pushed_at": "2025-06-27T08:35:54Z",
@@ -2418,7 +2430,7 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 105033,
+      "stars": 105048,
       "archived": false,
       "starred_at": "2025-01-27T06:10:02Z",
       "pushed_at": "2025-08-28T03:24:37Z",
@@ -2435,7 +2447,7 @@
         "llm-zero-to-hero",
         "llm101"
       ],
-      "stars": 2336,
+      "stars": 2337,
       "archived": false,
       "starred_at": "2025-01-26T11:23:16Z",
       "pushed_at": "2026-12-08T15:23:14Z",
@@ -2452,10 +2464,10 @@
         "typesetting",
         "typst"
       ],
-      "stars": 57943,
+      "stars": 57992,
       "archived": false,
       "starred_at": "2025-01-26T05:23:37Z",
-      "pushed_at": "2026-12-14T07:08:54Z",
+      "pushed_at": "2026-12-20T19:26:08Z",
       "category": "其他"
     },
     {
@@ -2477,10 +2489,10 @@
         "yt-dlp",
         "yt-dlp-gui"
       ],
-      "stars": 11592,
+      "stars": 11705,
       "archived": false,
       "starred_at": "2025-01-02T06:31:55Z",
-      "pushed_at": "2026-12-14T02:13:05Z",
+      "pushed_at": "2026-12-21T02:12:54Z",
       "category": "其他"
     },
     {
@@ -2499,10 +2511,10 @@
         "vless",
         "vmess"
       ],
-      "stars": 17991,
+      "stars": 18009,
       "archived": false,
       "starred_at": "2024-12-31T01:48:11Z",
-      "pushed_at": "2026-12-14T15:57:43Z",
+      "pushed_at": "2026-12-20T16:07:04Z",
       "category": "其他"
     },
     {
@@ -2515,7 +2527,7 @@
         "v2ray",
         "vmess"
       ],
-      "stars": 29984,
+      "stars": 29996,
       "archived": false,
       "starred_at": "2024-11-30T12:35:00Z",
       "pushed_at": "2026-01-15T00:50:11Z",
@@ -2575,7 +2587,7 @@
       "description": "通过阅读网上的资料代码，进行自我加工，努力实现常用的机器学习算法。实现算法有KNN、Kmeans、EM、Perceptron、决策树、逻辑回归、svm、adaboost、朴素贝叶斯",
       "language": "Python",
       "topics": [],
-      "stars": 739,
+      "stars": 738,
       "archived": false,
       "starred_at": "2024-09-24T07:51:15Z",
       "pushed_at": "2019-10-22T11:12:50Z",
@@ -2596,10 +2608,10 @@
         "swiftui",
         "window-management"
       ],
-      "stars": 12128,
+      "stars": 12149,
       "archived": false,
       "starred_at": "2024-08-07T14:31:50Z",
-      "pushed_at": "2026-12-05T03:28:43Z",
+      "pushed_at": "2026-12-21T06:01:08Z",
       "category": "工具脚本"
     },
     {
@@ -2608,10 +2620,10 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 56301,
+      "stars": 56582,
       "archived": false,
       "starred_at": "2024-07-16T01:33:30Z",
-      "pushed_at": "2026-12-10T16:19:04Z",
+      "pushed_at": "2026-12-15T18:39:55Z",
       "category": "其他"
     },
     {
@@ -2633,7 +2645,7 @@
         "smo",
         "svm"
       ],
-      "stars": 10429,
+      "stars": 10433,
       "archived": false,
       "starred_at": "2024-06-30T12:37:33Z",
       "pushed_at": "2024-07-12T11:28:35Z",
@@ -2651,7 +2663,7 @@
         "macos",
         "smc"
       ],
-      "stars": 2196,
+      "stars": 2194,
       "archived": false,
       "starred_at": "2024-06-30T12:36:05Z",
       "pushed_at": "2025-11-07T21:48:26Z",
@@ -2692,10 +2704,10 @@
         "python",
         "rag"
       ],
-      "stars": 24431,
+      "stars": 24448,
       "archived": false,
       "starred_at": "2024-04-21T13:54:48Z",
-      "pushed_at": "2026-09-20T00:41:31Z",
+      "pushed_at": "2026-12-19T08:34:36Z",
       "category": "AI Agent"
     },
     {
@@ -2710,7 +2722,7 @@
         "reinforcement-learning",
         "tpu"
       ],
-      "stars": 17469,
+      "stars": 17470,
       "archived": true,
       "starred_at": "2024-04-14T12:51:55Z",
       "pushed_at": "2023-06-02T18:55:09Z",
@@ -2729,7 +2741,7 @@
         "nlp",
         "pytorch"
       ],
-      "stars": 9840,
+      "stars": 9842,
       "archived": false,
       "starred_at": "2024-04-14T12:50:59Z",
       "pushed_at": "2024-04-16T07:27:13Z",
@@ -2747,7 +2759,7 @@
         "nlp",
         "tensorflow"
       ],
-      "stars": 40003,
+      "stars": 39999,
       "archived": true,
       "starred_at": "2024-04-14T12:28:12Z",
       "pushed_at": "2024-07-23T23:39:41Z",
@@ -2765,7 +2777,7 @@
         "pytorch",
         "transformer"
       ],
-      "stars": 6524,
+      "stars": 6523,
       "archived": false,
       "starred_at": "2024-04-14T12:26:20Z",
       "pushed_at": "2023-09-15T12:57:08Z",
@@ -2779,7 +2791,7 @@
       "topics": [
         "echarts"
       ],
-      "stars": 1819,
+      "stars": 1818,
       "archived": false,
       "starred_at": "2024-04-13T13:10:25Z",
       "pushed_at": "2024-03-12T02:35:10Z",
@@ -2791,7 +2803,7 @@
       "description": "A little word cloud generator in Python",
       "language": "Python",
       "topics": [],
-      "stars": 10543,
+      "stars": 10544,
       "archived": false,
       "starred_at": "2024-04-13T12:15:47Z",
       "pushed_at": "2026-01-22T01:57:37Z",
@@ -2824,10 +2836,10 @@
         "rag",
         "typescript"
       ],
-      "stars": 150796,
+      "stars": 151017,
       "archived": false,
       "starred_at": "2024-04-01T03:37:35Z",
-      "pushed_at": "2026-12-14T16:54:10Z",
+      "pushed_at": "2026-12-21T08:40:13Z",
       "category": "AI Agent"
     },
     {
@@ -2846,7 +2858,7 @@
         "transformer",
         "tutorial"
       ],
-      "stars": 14933,
+      "stars": 14936,
       "archived": false,
       "starred_at": "2024-03-28T08:12:53Z",
       "pushed_at": "2024-02-21T13:49:10Z",
@@ -2876,10 +2888,10 @@
         "surge",
         "v2ray"
       ],
-      "stars": 29750,
+      "stars": 29822,
       "archived": false,
       "starred_at": "2024-03-05T02:09:31Z",
-      "pushed_at": "2026-12-13T22:35:18Z",
+      "pushed_at": "2026-12-20T22:36:35Z",
       "category": "其他"
     },
     {
@@ -2903,10 +2915,10 @@
         "ollama",
         "qwen"
       ],
-      "stars": 190218,
+      "stars": 190910,
       "archived": false,
       "starred_at": "2024-03-03T01:13:01Z",
-      "pushed_at": "2026-12-13T19:51:45Z",
+      "pushed_at": "2026-12-21T08:50:16Z",
       "category": "LLM & 大模型"
     },
     {
@@ -2919,7 +2931,7 @@
         "numpy",
         "pandas"
       ],
-      "stars": 9032,
+      "stars": 9029,
       "archived": false,
       "starred_at": "2024-02-29T07:37:32Z",
       "pushed_at": "2026-08-26T01:32:23Z",
@@ -2935,7 +2947,7 @@
         "paper",
         "reading-list"
       ],
-      "stars": 34196,
+      "stars": 34209,
       "archived": false,
       "starred_at": "2024-02-27T12:57:28Z",
       "pushed_at": "2025-03-22T03:49:35Z",
@@ -2956,7 +2968,7 @@
       "stars": 3789,
       "archived": false,
       "starred_at": "2024-02-24T08:55:04Z",
-      "pushed_at": "2026-12-07T06:21:37Z",
+      "pushed_at": "2026-12-18T14:56:22Z",
       "category": "工具脚本"
     },
     {
@@ -2997,7 +3009,7 @@
         "pyqt",
         "wechat"
       ],
-      "stars": 42375,
+      "stars": 42380,
       "archived": false,
       "starred_at": "2024-02-03T09:36:11Z",
       "pushed_at": "2025-12-30T13:31:16Z",
@@ -3018,7 +3030,7 @@
       "stars": 281,
       "archived": false,
       "starred_at": "2024-02-03T04:00:54Z",
-      "pushed_at": "2026-12-14T01:52:18Z",
+      "pushed_at": "2026-12-21T01:52:14Z",
       "category": "Full Stack 开发"
     },
     {
@@ -3039,7 +3051,7 @@
         "telegraph",
         "upload-images"
       ],
-      "stars": 4711,
+      "stars": 4709,
       "archived": false,
       "starred_at": "2024-02-01T08:56:29Z",
       "pushed_at": "2026-07-27T03:57:46Z",
@@ -3051,7 +3063,7 @@
       "description": "🥊  Free & Unlimited Image Hosting",
       "language": "JavaScript",
       "topics": [],
-      "stars": 646,
+      "stars": 642,
       "archived": true,
       "starred_at": "2024-02-01T00:51:44Z",
       "pushed_at": "2024-05-02T13:29:43Z",
@@ -3070,10 +3082,10 @@
         "sso",
         "token"
       ],
-      "stars": 19133,
+      "stars": 19137,
       "archived": false,
       "starred_at": "2024-01-29T12:22:14Z",
-      "pushed_at": "2026-12-10T12:59:21Z",
+      "pushed_at": "2026-12-16T19:44:51Z",
       "category": "Full Stack 开发"
     },
     {
@@ -3090,7 +3102,7 @@
         "open-source",
         "opensource"
       ],
-      "stars": 5268,
+      "stars": 5277,
       "archived": false,
       "starred_at": "2024-01-29T08:42:32Z",
       "pushed_at": "2026-12-10T07:56:08Z",
@@ -3122,10 +3134,10 @@
         "tokenizer",
         "transformers"
       ],
-      "stars": 109976,
+      "stars": 110293,
       "archived": false,
       "starred_at": "2024-01-29T00:12:46Z",
-      "pushed_at": "2026-12-10T20:07:49Z",
+      "pushed_at": "2026-12-17T03:22:48Z",
       "category": "LLM & 大模型"
     },
     {
@@ -3216,10 +3228,10 @@
         "open-source",
         "tutorial"
       ],
-      "stars": 57173,
+      "stars": 57262,
       "archived": false,
       "starred_at": "2023-11-21T01:28:28Z",
-      "pushed_at": "2026-12-03T17:03:34Z",
+      "pushed_at": "2026-12-21T08:21:14Z",
       "category": "学习资源"
     },
     {
@@ -3228,7 +3240,7 @@
       "description": "重新分类 Leetcode 高频题",
       "language": "",
       "topics": [],
-      "stars": 1328,
+      "stars": 1327,
       "archived": false,
       "starred_at": "2023-11-21T01:25:05Z",
       "pushed_at": "2023-03-19T02:29:27Z",
@@ -3245,10 +3257,10 @@
         "package-manager",
         "python"
       ],
-      "stars": 8130,
+      "stars": 8132,
       "archived": false,
       "starred_at": "2023-11-18T05:09:15Z",
-      "pushed_at": "2026-11-19T10:56:34Z",
+      "pushed_at": "2026-12-18T16:13:58Z",
       "category": "其他"
     },
     {
@@ -3269,10 +3281,10 @@
         "slack",
         "webrtc"
       ],
-      "stars": 46580,
+      "stars": 46694,
       "archived": false,
       "starred_at": "2023-11-15T00:16:02Z",
-      "pushed_at": "2026-12-14T17:24:46Z",
+      "pushed_at": "2026-12-21T08:54:31Z",
       "category": "Full Stack 开发"
     },
     {
@@ -3285,7 +3297,7 @@
         "machine-learning",
         "pumpkin-book"
       ],
-      "stars": 26208,
+      "stars": 26212,
       "archived": false,
       "starred_at": "2023-11-07T23:57:03Z",
       "pushed_at": "2026-12-09T23:22:34Z",
@@ -3308,7 +3320,7 @@
         "tensorflow-examples",
         "tensorflow-tutorials"
       ],
-      "stars": 6336,
+      "stars": 6334,
       "archived": false,
       "starred_at": "2023-11-03T11:47:55Z",
       "pushed_at": "2020-09-23T15:50:30Z",
@@ -3327,7 +3339,7 @@
         "gpt-4",
         "research-project"
       ],
-      "stars": 33621,
+      "stars": 33610,
       "archived": false,
       "starred_at": "2023-11-02T05:37:25Z",
       "pushed_at": "2026-06-18T18:38:25Z",
@@ -3351,7 +3363,7 @@
       "description": "Stable Diffusion with Core ML on Apple Silicon",
       "language": "Python",
       "topics": [],
-      "stars": 17963,
+      "stars": 17965,
       "archived": false,
       "starred_at": "2023-10-27T06:18:57Z",
       "pushed_at": "2026-09-11T16:04:51Z",
@@ -3367,7 +3379,7 @@
         "macos",
         "stable-diffusion"
       ],
-      "stars": 13596,
+      "stars": 13597,
       "archived": false,
       "starred_at": "2023-10-27T06:17:49Z",
       "pushed_at": "2024-10-30T16:56:14Z",
@@ -3381,7 +3393,7 @@
       "topics": [
         "deeplearning-ai"
       ],
-      "stars": 21312,
+      "stars": 21322,
       "archived": false,
       "starred_at": "2023-10-25T06:01:52Z",
       "pushed_at": "2026-10-05T08:57:58Z",
@@ -3402,7 +3414,7 @@
         "tensorflow",
         "tensorflow2"
       ],
-      "stars": 13194,
+      "stars": 13188,
       "archived": false,
       "starred_at": "2023-10-24T03:05:57Z",
       "pushed_at": "2021-08-30T10:54:30Z",
@@ -3433,7 +3445,7 @@
         "tts",
         "voice-cloning"
       ],
-      "stars": 60275,
+      "stars": 60287,
       "archived": false,
       "starred_at": "2023-10-04T01:31:07Z",
       "pushed_at": "2026-03-09T10:31:58Z",
@@ -3467,7 +3479,7 @@
         "seed",
         "spring-boot"
       ],
-      "stars": 9667,
+      "stars": 9664,
       "archived": false,
       "starred_at": "2023-10-01T12:31:57Z",
       "pushed_at": "2023-12-17T23:35:07Z",
@@ -3484,10 +3496,10 @@
         "redis-gui",
         "redis-gui-client"
       ],
-      "stars": 8970,
+      "stars": 8975,
       "archived": false,
       "starred_at": "2023-09-27T09:20:18Z",
-      "pushed_at": "2026-12-14T14:17:39Z",
+      "pushed_at": "2026-12-21T00:09:38Z",
       "category": "Full Stack 开发"
     },
     {
@@ -3517,7 +3529,7 @@
         "visual-programming",
         "walking"
       ],
-      "stars": 5647,
+      "stars": 5658,
       "archived": false,
       "starred_at": "2023-09-24T07:39:11Z",
       "pushed_at": "2026-12-08T07:12:09Z",
@@ -3579,10 +3591,10 @@
         "transformers",
         "yolo"
       ],
-      "stars": 13864,
+      "stars": 13904,
       "archived": false,
       "starred_at": "2023-08-27T06:42:18Z",
-      "pushed_at": "2026-12-14T17:11:19Z",
+      "pushed_at": "2026-12-21T08:49:18Z",
       "category": "LLM & 大模型"
     },
     {
@@ -3599,7 +3611,7 @@
         "swiftui",
         "wine"
       ],
-      "stars": 15025,
+      "stars": 15023,
       "archived": true,
       "starred_at": "2023-08-24T09:57:54Z",
       "pushed_at": "2025-05-11T17:50:04Z",
@@ -3632,7 +3644,7 @@
         "react-hooks",
         "typescript"
       ],
-      "stars": 36140,
+      "stars": 36160,
       "archived": false,
       "starred_at": "2023-08-24T09:57:48Z",
       "pushed_at": "2026-09-10T12:56:35Z",
@@ -3648,10 +3660,10 @@
         "mybatis",
         "sql"
       ],
-      "stars": 20430,
+      "stars": 20427,
       "archived": false,
       "starred_at": "2023-08-11T08:02:46Z",
-      "pushed_at": "2026-12-14T03:31:21Z",
+      "pushed_at": "2026-12-20T20:22:00Z",
       "category": "Full Stack 开发"
     },
     {
@@ -3685,7 +3697,7 @@
         "typing-practice",
         "typingspeedtest"
       ],
-      "stars": 24196,
+      "stars": 24267,
       "archived": false,
       "starred_at": "2023-08-09T03:53:39Z",
       "pushed_at": "2026-11-26T11:55:34Z",
@@ -3697,7 +3709,7 @@
       "description": "清华大学飞跃手册",
       "language": "",
       "topics": [],
-      "stars": 467,
+      "stars": 468,
       "archived": false,
       "starred_at": "2023-08-07T08:25:48Z",
       "pushed_at": "2026-08-25T23:44:56Z",
@@ -3719,7 +3731,7 @@
         "web",
         "xkcoding"
       ],
-      "stars": 34004,
+      "stars": 33999,
       "archived": false,
       "starred_at": "2023-08-06T10:06:08Z",
       "pushed_at": "2024-07-24T02:02:52Z",
@@ -3738,7 +3750,7 @@
         "spring-data-jpa",
         "springboot"
       ],
-      "stars": 5261,
+      "stars": 5260,
       "archived": false,
       "starred_at": "2023-08-06T10:01:58Z",
       "pushed_at": "2026-02-02T13:08:52Z",
@@ -3771,7 +3783,7 @@
         "wireshark",
         "wireshark-http"
       ],
-      "stars": 5238,
+      "stars": 5242,
       "archived": false,
       "starred_at": "2023-07-28T15:43:08Z",
       "pushed_at": "2021-03-08T09:59:21Z",
@@ -3792,7 +3804,7 @@
         "python",
         "tcp"
       ],
-      "stars": 18688,
+      "stars": 18698,
       "archived": false,
       "starred_at": "2023-07-26T09:10:46Z",
       "pushed_at": "2024-11-27T06:32:13Z",
@@ -3825,7 +3837,7 @@
         "springcloud",
         "vue3"
       ],
-      "stars": 48790,
+      "stars": 48853,
       "archived": false,
       "starred_at": "2023-07-26T08:59:33Z",
       "pushed_at": "2026-12-02T12:09:14Z",
@@ -3866,10 +3878,10 @@
         "snake-game",
         "svg-animations"
       ],
-      "stars": 6227,
+      "stars": 6241,
       "archived": false,
       "starred_at": "2023-07-23T16:17:57Z",
-      "pushed_at": "2026-11-17T00:39:09Z",
+      "pushed_at": "2026-12-16T22:39:21Z",
       "category": "工具脚本"
     },
     {
@@ -3878,7 +3890,7 @@
       "description": "精益副业：程序员如何优雅地做副业",
       "language": "",
       "topics": [],
-      "stars": 12224,
+      "stars": 12230,
       "archived": false,
       "starred_at": "2023-07-19T00:42:28Z",
       "pushed_at": "2024-03-28T04:22:59Z",
@@ -3894,7 +3906,7 @@
         "spring",
         "springboot"
       ],
-      "stars": 5107,
+      "stars": 5110,
       "archived": false,
       "starred_at": "2023-07-18T06:41:14Z",
       "pushed_at": "2026-03-09T10:02:35Z",
@@ -3906,10 +3918,10 @@
       "description": "A cute running cat animation on your windows taskbar.",
       "language": "C#",
       "topics": [],
-      "stars": 10385,
+      "stars": 10388,
       "archived": false,
       "starred_at": "2023-07-10T14:14:40Z",
-      "pushed_at": "2026-12-14T16:21:12Z",
+      "pushed_at": "2026-12-20T13:28:35Z",
       "category": "其他"
     },
     {
@@ -3926,10 +3938,10 @@
         "dnspod",
         "porkbun"
       ],
-      "stars": 17688,
+      "stars": 17709,
       "archived": false,
       "starred_at": "2023-07-09T09:46:50Z",
-      "pushed_at": "2026-12-14T08:41:56Z",
+      "pushed_at": "2026-12-21T08:41:51Z",
       "category": "其他"
     },
     {
@@ -3955,7 +3967,7 @@
         "upscaling",
         "web"
       ],
-      "stars": 165439,
+      "stars": 165431,
       "archived": false,
       "starred_at": "2023-07-09T09:15:27Z",
       "pushed_at": "2026-03-02T07:00:53Z",
@@ -3967,7 +3979,7 @@
       "description": "pagehelper-spring-boot",
       "language": "Java",
       "topics": [],
-      "stars": 1600,
+      "stars": 1599,
       "archived": false,
       "starred_at": "2023-07-09T04:52:05Z",
       "pushed_at": "2026-10-24T15:54:21Z",
@@ -3995,10 +4007,10 @@
         "stable-diffusion-webui",
         "stable-diffusion-webui-plugin"
       ],
-      "stars": 4809,
+      "stars": 4811,
       "archived": false,
       "starred_at": "2023-07-08T07:52:49Z",
-      "pushed_at": "2026-12-07T23:29:35Z",
+      "pushed_at": "2026-12-14T22:28:46Z",
       "category": "LLM & 大模型"
     },
     {
@@ -4016,7 +4028,7 @@
         "spring-cloud",
         "spring-cloud-alibaba"
       ],
-      "stars": 20104,
+      "stars": 20101,
       "archived": false,
       "starred_at": "2023-07-03T08:48:18Z",
       "pushed_at": "2024-04-28T06:20:25Z",
@@ -4102,7 +4114,7 @@
         "vercel",
         "webui"
       ],
-      "stars": 88975,
+      "stars": 88983,
       "archived": false,
       "starred_at": "2023-06-11T02:09:17Z",
       "pushed_at": "2026-10-20T10:19:31Z",
@@ -4114,10 +4126,10 @@
       "description": "An interactive git visualization and tutorial. Aspiring students of git can use this app to educate and challenge themselves towards mastery of git!",
       "language": "JavaScript",
       "topics": [],
-      "stars": 34326,
+      "stars": 34343,
       "archived": false,
       "starred_at": "2023-06-04T03:22:27Z",
-      "pushed_at": "2026-12-14T14:11:14Z",
+      "pushed_at": "2026-12-20T18:45:38Z",
       "category": "学习资源"
     },
     {
@@ -4135,7 +4147,7 @@
         "kmp",
         "leetcode"
       ],
-      "stars": 136144,
+      "stars": 136156,
       "archived": false,
       "starred_at": "2023-06-02T14:10:57Z",
       "pushed_at": "2026-10-18T11:43:51Z",
@@ -4159,7 +4171,7 @@
       "description": "Java后端知识图谱🔥 帮助Java初学者成长",
       "language": "",
       "topics": [],
-      "stars": 18923,
+      "stars": 18919,
       "archived": false,
       "starred_at": "2023-05-09T14:44:41Z",
       "pushed_at": "2024-05-28T13:19:20Z",
@@ -4200,7 +4212,7 @@
         "vue-router",
         "vuex"
       ],
-      "stars": 4657,
+      "stars": 4650,
       "archived": false,
       "starred_at": "2023-04-24T11:39:51Z",
       "pushed_at": "2025-06-10T13:26:50Z",
@@ -4231,10 +4243,10 @@
         "software-architect-roadmap",
         "vue-roadmap"
       ],
-      "stars": 373827,
+      "stars": 374208,
       "archived": false,
       "starred_at": "2023-04-21T15:43:50Z",
-      "pushed_at": "2026-12-14T12:30:38Z",
+      "pushed_at": "2026-12-18T17:30:58Z",
       "category": "学习资源"
     },
     {
@@ -4259,10 +4271,10 @@
         "react",
         "teachers"
       ],
-      "stars": 460256,
+      "stars": 460434,
       "archived": false,
       "starred_at": "2023-04-21T09:03:28Z",
-      "pushed_at": "2026-12-14T16:43:20Z",
+      "pushed_at": "2026-12-21T05:55:05Z",
       "category": "学习资源"
     },
     {
@@ -4273,7 +4285,7 @@
       "topics": [
         "java"
       ],
-      "stars": 3859,
+      "stars": 3860,
       "archived": false,
       "starred_at": "2023-04-21T05:05:05Z",
       "pushed_at": "2024-08-08T12:55:41Z",
@@ -4295,7 +4307,7 @@
         "style-guides",
         "styleguide"
       ],
-      "stars": 6213,
+      "stars": 6214,
       "archived": false,
       "starred_at": "2023-04-21T02:40:41Z",
       "pushed_at": "2025-11-23T04:24:59Z",
@@ -4307,7 +4319,7 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 188218,
+      "stars": 188230,
       "archived": false,
       "starred_at": "2023-04-19T09:51:25Z",
       "pushed_at": "2026-07-29T15:18:29Z",
@@ -4340,10 +4352,10 @@
         "self-hosted",
         "workflow-automation"
       ],
-      "stars": 188514,
+      "stars": 188655,
       "archived": false,
       "starred_at": "2023-04-18T04:51:22Z",
-      "pushed_at": "2026-12-14T17:25:07Z",
+      "pushed_at": "2026-12-21T08:23:58Z",
       "category": "AI Agent"
     },
     {
@@ -4352,7 +4364,7 @@
       "description": "27天成为Java大神",
       "language": "Java",
       "topics": [],
-      "stars": 14692,
+      "stars": 14690,
       "archived": false,
       "starred_at": "2023-04-16T06:55:07Z",
       "pushed_at": "2024-07-20T03:42:57Z",
@@ -4384,7 +4396,7 @@
       "description": "Simple Dynamic Strings library for C",
       "language": "C",
       "topics": [],
-      "stars": 5611,
+      "stars": 5616,
       "archived": false,
       "starred_at": "2023-04-16T06:37:58Z",
       "pushed_at": "2025-04-18T10:59:31Z",
@@ -4401,7 +4413,7 @@
         "hellogithub",
         "python"
       ],
-      "stars": 195191,
+      "stars": 196787,
       "archived": false,
       "starred_at": "2023-04-16T06:35:29Z",
       "pushed_at": "2026-11-27T12:50:49Z",
@@ -4419,7 +4431,7 @@
         "pointers",
         "torvalds"
       ],
-      "stars": 2308,
+      "stars": 2310,
       "archived": false,
       "starred_at": "2023-04-16T06:33:06Z",
       "pushed_at": "2024-04-24T09:17:06Z",
@@ -4431,10 +4443,10 @@
       "description": "简单描述工作内容，帮你生成完整周报",
       "language": "TypeScript",
       "topics": [],
-      "stars": 3226,
+      "stars": 3225,
       "archived": false,
       "starred_at": "2023-04-09T04:48:32Z",
-      "pushed_at": "2026-10-17T08:02:33Z",
+      "pushed_at": "2026-12-18T02:53:59Z",
       "category": "其他"
     },
     {
@@ -4450,10 +4462,10 @@
         "new-yorker",
         "pdf"
       ],
-      "stars": 40484,
+      "stars": 40616,
       "archived": false,
       "starred_at": "2023-04-04T14:38:45Z",
-      "pushed_at": "2026-12-11T21:46:42Z",
+      "pushed_at": "2026-12-18T21:47:01Z",
       "category": "学习资源"
     },
     {
@@ -4470,10 +4482,10 @@
         "firefox-extension",
         "safari-extension"
       ],
-      "stars": 10796,
+      "stars": 10801,
       "archived": false,
       "starred_at": "2023-04-01T03:32:47Z",
-      "pushed_at": "2026-12-14T14:51:20Z",
+      "pushed_at": "2026-12-21T01:21:56Z",
       "category": "LLM & 大模型"
     },
     {
@@ -4494,10 +4506,10 @@
         "pentesting",
         "security"
       ],
-      "stars": 10665,
+      "stars": 10715,
       "archived": false,
       "starred_at": "2023-03-25T06:01:11Z",
-      "pushed_at": "2026-12-13T16:07:43Z",
+      "pushed_at": "2026-12-20T17:24:24Z",
       "category": "学习资源"
     },
     {
@@ -4527,7 +4539,7 @@
         "tana",
         "vscode"
       ],
-      "stars": 2473,
+      "stars": 2475,
       "archived": false,
       "starred_at": "2023-03-24T06:53:12Z",
       "pushed_at": "2026-11-14T17:49:36Z",
@@ -4539,7 +4551,7 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "topics": [],
-      "stars": 114722,
+      "stars": 115231,
       "archived": false,
       "starred_at": "2023-03-24T00:23:11Z",
       "pushed_at": "2026-08-31T17:19:19Z",
@@ -4554,7 +4566,7 @@
         "chatgpt",
         "chatgpt-plugins"
       ],
-      "stars": 21288,
+      "stars": 21293,
       "archived": true,
       "starred_at": "2023-03-24T00:22:59Z",
       "pushed_at": "2024-07-04T22:00:16Z",
@@ -4579,7 +4591,7 @@
         "scraper",
         "slack-bot"
       ],
-      "stars": 4390,
+      "stars": 4389,
       "archived": true,
       "starred_at": "2023-03-23T08:42:54Z",
       "pushed_at": "2026-02-05T10:40:28Z",
@@ -4607,7 +4619,7 @@
         "python",
         "python3"
       ],
-      "stars": 80686,
+      "stars": 81066,
       "archived": false,
       "starred_at": "2023-03-19T10:13:12Z",
       "pushed_at": "2026-09-30T08:10:34Z",
@@ -4626,8 +4638,8 @@
         "wechat-plugin",
         "weixin-plugin"
       ],
-      "stars": 22468,
-      "archived": true,
+      "stars": 22465,
+      "archived": false,
       "starred_at": "2023-03-17T01:11:25Z",
       "pushed_at": "2025-02-13T21:53:57Z",
       "category": "工具脚本"
@@ -4654,7 +4666,7 @@
         "webview",
         "windows"
       ],
-      "stars": 54730,
+      "stars": 54801,
       "archived": false,
       "starred_at": "2023-03-06T06:51:27Z",
       "pushed_at": "2024-08-29T17:58:11Z",
@@ -4666,10 +4678,10 @@
       "description": "Make bilingual epub books Using AI translate",
       "language": "Python",
       "topics": [],
-      "stars": 9995,
+      "stars": 10003,
       "archived": false,
       "starred_at": "2023-03-06T03:19:19Z",
-      "pushed_at": "2026-12-08T03:45:51Z",
+      "pushed_at": "2026-12-14T23:02:57Z",
       "category": "学习资源"
     },
     {
@@ -4724,10 +4736,10 @@
         "course-project",
         "tsinghua-university"
       ],
-      "stars": 38176,
+      "stars": 38188,
       "archived": false,
       "starred_at": "2022-11-22T07:57:54Z",
-      "pushed_at": "2026-11-15T17:41:28Z",
+      "pushed_at": "2026-12-16T18:27:39Z",
       "category": "学习资源"
     },
     {
@@ -4757,10 +4769,10 @@
         "pi-hole",
         "surge"
       ],
-      "stars": 11043,
+      "stars": 11063,
       "archived": false,
       "starred_at": "2022-11-12T06:59:36Z",
-      "pushed_at": "2026-12-14T08:05:15Z",
+      "pushed_at": "2026-12-19T21:32:31Z",
       "category": "工具脚本"
     },
     {
@@ -4769,7 +4781,7 @@
       "description": "",
       "language": "C++",
       "topics": [],
-      "stars": 5978,
+      "stars": 5977,
       "archived": false,
       "starred_at": "2022-11-09T16:11:46Z",
       "pushed_at": "2026-03-04T02:51:38Z",
@@ -4795,7 +4807,7 @@
         "ml",
         "python"
       ],
-      "stars": 905,
+      "stars": 903,
       "archived": false,
       "starred_at": "2022-11-08T02:13:02Z",
       "pushed_at": "2021-08-29T14:56:00Z",
@@ -4837,7 +4849,7 @@
         "algorithm",
         "cpp11"
       ],
-      "stars": 1298,
+      "stars": 1302,
       "archived": false,
       "starred_at": "2022-11-07T12:33:44Z",
       "pushed_at": "2021-11-30T16:41:53Z",
@@ -4854,7 +4866,7 @@
         "translation",
         "tutorial"
       ],
-      "stars": 22231,
+      "stars": 22236,
       "archived": false,
       "starred_at": "2022-10-10T15:15:00Z",
       "pushed_at": "2023-01-18T11:23:31Z",
@@ -4866,7 +4878,7 @@
       "description": "更新2008年版本的《上海交通大学生存手册》gitbook发布于https://survivesjtu.gitbook.io/survivesjtumanual/",
       "language": "CSS",
       "topics": [],
-      "stars": 6088,
+      "stars": 6102,
       "archived": false,
       "starred_at": "2022-10-03T02:46:34Z",
       "pushed_at": "2026-11-27T21:10:24Z",
@@ -4878,7 +4890,7 @@
       "description": "https://survivesjtu.github.io/SJTU-Application/#/",
       "language": "JavaScript",
       "topics": [],
-      "stars": 2033,
+      "stars": 2038,
       "archived": false,
       "starred_at": "2022-10-03T02:45:42Z",
       "pushed_at": "2024-02-07T01:22:59Z",
@@ -4924,7 +4936,7 @@
         "security",
         "websecurity"
       ],
-      "stars": 1254,
+      "stars": 1258,
       "archived": false,
       "starred_at": "2022-09-10T08:07:53Z",
       "pushed_at": "2026-06-01T01:16:49Z",
@@ -4948,7 +4960,7 @@
       "description": "一个收集C/C++新手学习的入门项目，整理收纳开发者开源的小项目、工具、框架、游戏等，视频，书籍，面试题/算法题，技术文章。",
       "language": "C++",
       "topics": [],
-      "stars": 8347,
+      "stars": 8350,
       "archived": false,
       "starred_at": "2022-08-18T10:13:47Z",
       "pushed_at": "2024-05-20T12:11:08Z",
@@ -4978,7 +4990,7 @@
         "study",
         "writeup"
       ],
-      "stars": 5744,
+      "stars": 5747,
       "archived": false,
       "starred_at": "2022-08-18T10:13:25Z",
       "pushed_at": "2024-06-06T02:54:19Z",
@@ -5009,10 +5021,10 @@
         "vue",
         "weibo"
       ],
-      "stars": 27571,
+      "stars": 27580,
       "archived": false,
       "starred_at": "2022-08-16T02:52:07Z",
-      "pushed_at": "2026-12-13T06:37:33Z",
+      "pushed_at": "2026-12-17T10:15:10Z",
       "category": "Full Stack 开发"
     },
     {
@@ -5021,7 +5033,7 @@
       "description": "955 不加班的公司名单 - 工作 955，work–life balance (工作与生活的平衡)",
       "language": "",
       "topics": [],
-      "stars": 36462,
+      "stars": 36454,
       "archived": false,
       "starred_at": "2022-08-12T11:26:10Z",
       "pushed_at": "2025-02-03T05:15:20Z",
@@ -5065,7 +5077,7 @@
         "security-tools",
         "toolkit"
       ],
-      "stars": 1300,
+      "stars": 1299,
       "archived": false,
       "starred_at": "2022-08-12T04:32:25Z",
       "pushed_at": "2023-10-16T02:59:08Z",
@@ -5089,10 +5101,10 @@
         "tun",
         "vpn"
       ],
-      "stars": 23392,
+      "stars": 23429,
       "archived": false,
       "starred_at": "2022-08-09T15:07:43Z",
-      "pushed_at": "2026-12-12T23:40:19Z",
+      "pushed_at": "2026-12-16T06:52:51Z",
       "category": "其他"
     },
     {
@@ -5110,7 +5122,7 @@
         "offer",
         "programmers"
       ],
-      "stars": 10766,
+      "stars": 10763,
       "archived": false,
       "starred_at": "2022-08-09T10:35:43Z",
       "pushed_at": "2025-05-03T13:50:26Z",
@@ -5131,7 +5143,7 @@
         "python",
         "system-design"
       ],
-      "stars": 186691,
+      "stars": 186726,
       "archived": false,
       "starred_at": "2022-08-09T10:26:56Z",
       "pushed_at": "2026-11-27T19:44:25Z",
@@ -5158,7 +5170,7 @@
       "stars": 93,
       "archived": false,
       "starred_at": "2022-08-08T15:48:38Z",
-      "pushed_at": "2026-12-14T11:34:39Z",
+      "pushed_at": "2026-12-21T03:07:36Z",
       "category": "Full Stack 开发"
     },
     {
@@ -5187,7 +5199,7 @@
         "security-researchers",
         "sysops"
       ],
-      "stars": 265974,
+      "stars": 267639,
       "archived": false,
       "starred_at": "2022-08-08T09:56:23Z",
       "pushed_at": "2024-11-19T14:00:38Z",
@@ -5199,7 +5211,7 @@
       "description": "润学全球官方指定GITHUB，整理润学宗旨、纲领、理论和各类润之实例；解决为什么润，润去哪里，怎么润三大问题； 并成为新中国人的核心宗教，核心信念。",
       "language": "",
       "topics": [],
-      "stars": 32888,
+      "stars": 32892,
       "archived": false,
       "starred_at": "2022-04-12T15:23:04Z",
       "pushed_at": "2024-07-31T03:44:51Z",
